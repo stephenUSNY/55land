@@ -16,6 +16,12 @@
       copy: "An open cockpit, a sculpted wing and a distinctive four-fan design. P1 makes flight an intensely personal experience.",
       alt: "P1 Solo in a dark studio.",
       image: "img/p1-campaign-v2.webp",
+      specs: [
+        ["Seats", "1"],
+        ["Range", "about 100 km"],
+        ["Cruise speed", "about 150 km/h"],
+        ["Flight time", "about 40 minutes"],
+      ],
     },
     p2: {
       label: "P2 / TWO-SEAT ROAD & AIR",
@@ -23,6 +29,11 @@
       copy: "P2 is a two-seat vehicle for the road and the sky. An enclosed cabin, a high wing and three wheels: personal travel with room to share the experience.",
       alt: "P2 two-seat road and air vehicle in a dark studio.",
       image: "img/p2-campaign.webp",
+      specs: [
+        ["Seats", "2, plus luggage"],
+        ["Range in the air", "400 km"],
+        ["On the road", "Three wheels"],
+      ],
     },
     c5: {
       label: "C5 / LIGHT CARGO",
@@ -30,6 +41,12 @@
       copy: "C5 is a compact unmanned aircraft for light cargo. Its high wing, lift propellers and clean silhouette express an ambition to connect more places through flight.",
       alt: "C5 light cargo aircraft in a light studio.",
       image: "img/c5-campaign.webp",
+      specs: [
+        ["Payload", "5 kg"],
+        ["Range", "about 130 km"],
+        ["Cruise speed", "about 80 km/h"],
+        ["Takeoff weight", "under 55 lb"],
+      ],
     },
     c30: {
       label: "C30 / CARGO TRANSPORT",
@@ -37,11 +54,20 @@
       copy: "C30 extends the cargo family with a larger aircraft. Its dedicated cargo body, high wing and twin-boom silhouette take on a broader role in moving goods between places.",
       alt: "C30 cargo aircraft with twin rotor booms and landing skids.",
       image: "img/c30-campaign.webp",
+      specs: [
+        ["Payload", "20 to 30 kg"],
+        ["Range", "more than 400 km"],
+      ],
     },
     s20: {
       label: "S20 SHUTTLE / SHORT-HOP CARGO",
       title: "Closer, by air.",
       copy: "S20 Shuttle is made for short-hop cargo, with aircraft and ground charging designed together. It stands upright and connects to a dedicated charging station between flights.",
+      specs: [
+        ["Payload", "20 kg"],
+        ["Range", "about 45 km per flight"],
+        ["Cruise speed", "about 115 km/h"],
+      ],
       defaultView: "charging",
       views: {
         aircraft: {
@@ -61,6 +87,18 @@
     document.getElementById("product-dialog-label").textContent = product.label;
     document.getElementById("product-dialog-title").textContent = product.title;
     document.getElementById("product-dialog-copy").textContent = product.copy;
+    const specs = document.getElementById("product-dialog-specs");
+    specs.replaceChildren(
+      ...product.specs.map(([term, value]) => {
+        const row = document.createElement("div");
+        const dt = document.createElement("dt");
+        const dd = document.createElement("dd");
+        dt.textContent = term;
+        dd.textContent = value;
+        row.append(dt, dd);
+        return row;
+      }),
+    );
     productGallery.hidden = !product.views;
     setProductView(product.defaultView);
   }
