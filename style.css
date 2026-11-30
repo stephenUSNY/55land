@@ -598,6 +598,171 @@ h3 {
   padding-left: 22px;
   border-left: 1px solid #b6bfc3;
 }
+.aircraft-section {
+  background: var(--paper);
+  padding-top: 105px;
+  padding-bottom: 82px;
+}
+.collection-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 55px;
+  margin-top: 32px;
+  margin-bottom: 72px;
+}
+.collection-heading > p {
+  max-width: 345px;
+  color: #626b70;
+  line-height: 1.75;
+}
+.collection-group-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
+  margin-bottom: 25px;
+}
+.collection-group-heading h3 {
+  font-size: 19px;
+  letter-spacing: -0.02em;
+}
+.collection-group-heading h3 > span {
+  font-size: 12px;
+  color: #747b7e;
+  margin-right: 20px;
+  vertical-align: middle;
+}
+.collection-group-heading > p {
+  font-size: 13px;
+  color: #697277;
+}
+.aircraft-grid {
+  display: grid;
+  gap: 28px;
+}
+.personal-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.cargo-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.cargo-group {
+  margin-top: 62px;
+}
+.aircraft-card {
+  min-width: 0;
+}
+.aircraft-card-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0 0 25px;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.aircraft-card-visual {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: #ced2d7;
+}
+.aircraft-card-visual img {
+  width: 100%;
+  aspect-ratio: 1672 / 941;
+  object-fit: contain;
+  transition: transform 0.65s var(--ease);
+}
+.aircraft-card-link:hover .aircraft-card-visual img {
+  transform: scale(1.025);
+}
+.aircraft-status {
+  position: absolute;
+  top: 17px;
+  left: 18px;
+  font-size: 10px;
+  line-height: 1.4;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  background: rgba(245, 247, 248, 0.9);
+  padding: 6px 9px;
+  color: #343c40;
+}
+.aircraft-image-note {
+  position: absolute;
+  right: 15px;
+  bottom: 10px;
+  font-size: 9px;
+  color: #414a50;
+}
+.dark-visual {
+  background: #141719;
+}
+.dark-visual .aircraft-status {
+  background: rgba(24, 27, 30, 0.75);
+  color: #f5f6f6;
+}
+.dark-visual .aircraft-image-note {
+  color: #c5cace;
+}
+.aircraft-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 24px;
+}
+.aircraft-name {
+  font-size: 36px;
+  line-height: 1.2;
+  letter-spacing: -0.055em;
+}
+.aircraft-name > span {
+  color: #757c80;
+  font-weight: 400;
+}
+.aircraft-card-heading .plus-icon {
+  width: 32px;
+  height: 32px;
+  font-size: 23px;
+  flex-shrink: 0;
+}
+.aircraft-card-link:hover .plus-icon {
+  color: var(--orange);
+  transform: rotate(90deg);
+}
+.aircraft-category {
+  display: block;
+  margin-top: 14px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.aircraft-description {
+  display: block;
+  margin-top: 5px;
+  color: #697277;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.collection-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 35px;
+  margin-top: 40px;
+}
+.collection-footer > p {
+  font-size: 12px;
+  color: #697277;
+  max-width: 490px;
+}
+.collection-footer .text-link {
+  flex-shrink: 0;
+}
 .vision-section {
   color: #f5f6f5;
   background: #151719;
@@ -847,8 +1012,8 @@ dialog::backdrop {
 .product-dialog-visual img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: 60% center;
+  object-fit: contain;
+  object-position: center;
   min-height: 550px;
 }
 .product-dialog-content {
@@ -1561,18 +1726,20 @@ select {
     transition: none !important;
   }
 }
-/* Keep the whole aircraft visible on taller desktop screens and in C5 detail. */
+/* Keep the whole aircraft visible on taller desktop screens and in detail. */
 @media (min-width: 801px) {
   .hero-image {
     object-fit: contain;
     object-position: center 68%;
   }
 }
-#product-dialog[data-product="c5"] .product-dialog-visual {
+#product-dialog:is(
+    [data-product="c5"],
+    [data-product="c30"],
+    [data-product="s20"]
+  )
+  .product-dialog-visual {
   background: #e0e4e7;
-}
-#product-dialog[data-product="c5"] .product-dialog-visual img {
-  object-fit: contain;
 }
 img {
   height: auto;
@@ -1589,11 +1756,67 @@ img {
   font-size: 16px;
 }
 @media (max-width: 800px) {
+  .aircraft-section {
+    padding-top: 70px;
+    padding-bottom: 60px;
+  }
+  .collection-heading {
+    display: block;
+    margin-bottom: 45px;
+  }
+  .collection-heading > p {
+    max-width: 550px;
+    margin-top: 26px;
+  }
+  .aircraft-grid {
+    gap: 24px;
+  }
+  .cargo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .aircraft-name {
+    font-size: 31px;
+  }
+  .aircraft-status {
+    left: 12px;
+    top: 12px;
+    font-size: 9px;
+  }
+  .collection-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
   .hero-image {
     height: 78%;
   }
 }
 @media (max-width: 520px) {
+  .collection-heading h2 {
+    font-size: 43px;
+  }
+  .collection-group-heading > p {
+    display: none;
+  }
+  .collection-group-heading h3 {
+    font-size: 19px;
+  }
+  .aircraft-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .aircraft-card-heading {
+    margin-top: 19px;
+  }
+  .aircraft-name {
+    font-size: 34px;
+  }
+  .cargo-group {
+    margin-top: 46px;
+  }
+  .aircraft-description {
+    font-size: 15px;
+  }
   .hero-image {
     height: 61%;
   }
