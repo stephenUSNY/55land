@@ -8,6 +8,7 @@
   const interest = document.getElementById("interest");
   const mobileMenu = document.getElementById("mobile-menu");
   const menuButton = document.querySelector(".menu-toggle");
+  const productGallery = document.getElementById("product-gallery");
   const products = {
     p1: {
       label: "P1 SOLO / PERSONAL FLIGHT",
@@ -40,9 +41,18 @@
     s20: {
       label: "S20 SHUTTLE / SHORT-HOP CARGO",
       title: "Closer, by air.",
-      copy: "S20 Shuttle explores short-hop cargo connections through a distinctive tail-sitter concept. An upright stance and a slender winged body offer a different design perspective within the 55.land cargo family.",
-      alt: "S20 Shuttle tail-sitter cargo concept standing upright on orange tail fins.",
-      image: "img/s20-campaign.webp",
+      copy: "S20 Shuttle explores short-hop cargo with aircraft and ground charging imagined together. Its upright tail-sitter form connects to a dedicated charging station — a central part of the concept, from one flight to the next.",
+      defaultView: "charging",
+      views: {
+        aircraft: {
+          alt: "S20 Shuttle tail-sitter cargo concept standing upright on orange tail fins.",
+          image: "img/s20-campaign.webp",
+        },
+        charging: {
+          alt: "S20 Shuttle connected by a visible black cable to a 55.land ground charging station.",
+          image: "img/s20-charging-campaign.webp",
+        },
+      },
     },
   };
   function updateProduct() {
@@ -51,10 +61,27 @@
     document.getElementById("product-dialog-label").textContent = product.label;
     document.getElementById("product-dialog-title").textContent = product.title;
     document.getElementById("product-dialog-copy").textContent = product.copy;
-    const img = document.getElementById("product-dialog-image");
-    img.src = product.image;
-    img.alt = product.alt;
+    productGallery.hidden = !product.views;
+    setProductView(product.defaultView);
   }
+  function setProductView(view) {
+    const product = products[activeProduct];
+    const visual = product.views?.[view] || product;
+    const img = document.getElementById("product-dialog-image");
+    img.src = visual.image;
+    img.alt = visual.alt;
+    productGallery.querySelectorAll("[data-product-view]").forEach((button) => {
+      button.setAttribute(
+        "aria-pressed",
+        String(button.dataset.productView === view),
+      );
+    });
+  }
+  productGallery.querySelectorAll("[data-product-view]").forEach((button) => {
+    button.addEventListener("click", () =>
+      setProductView(button.dataset.productView),
+    );
+  });
   function buildSummary(data) {
     const option = [...interest.options].find(
       (item) => item.value === data.interest,
