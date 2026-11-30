@@ -763,6 +763,52 @@ h3 {
 .collection-footer .text-link {
   flex-shrink: 0;
 }
+.charging-section {
+  padding-top: 65px;
+  padding-bottom: 65px;
+  background: #e4e7eb;
+}
+.charging-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--line);
+}
+.charging-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  align-items: center;
+  gap: 48px;
+  margin-top: 35px;
+}
+.charging-visual {
+  margin: 0;
+  min-width: 0;
+}
+.charging-visual img {
+  width: 100%;
+  height: auto;
+}
+.charging-visual figcaption {
+  color: #606a71;
+  font-size: 11px;
+  margin-top: 14px;
+}
+.charging-copy h2 {
+  font-size: clamp(38px, 4vw, 62px);
+}
+.charging-copy > p {
+  color: #626b70;
+  font-size: 16px;
+  line-height: 1.75;
+  margin-top: 25px;
+  max-width: 400px;
+}
+.charging-copy .text-link {
+  margin-top: 25px;
+}
 .vision-section {
   color: #f5f6f5;
   background: #151719;
@@ -1005,6 +1051,7 @@ dialog::backdrop {
   grid-template-columns: 1.1fr 1fr;
 }
 .product-dialog-visual {
+  position: relative;
   background: #090c0f;
   display: flex;
   align-items: center;
@@ -1018,6 +1065,34 @@ dialog::backdrop {
 }
 .product-dialog-content {
   padding: 70px 45px 45px;
+}
+.product-gallery {
+  position: absolute;
+  left: 50%;
+  bottom: 22px;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  background: #f1f2f2;
+  border: 1px solid #c0c6cc;
+  white-space: nowrap;
+}
+.product-gallery button {
+  border: 0;
+  background: transparent;
+  color: #343c42;
+  font-size: 12px;
+  padding: 10px 13px;
+  min-height: 40px;
+}
+.product-gallery button[aria-pressed="true"] {
+  background: var(--ink);
+  color: #fff;
+}
+.product-gallery button:hover {
+  background: var(--orange);
+  color: var(--ink);
 }
 .product-dialog-content h2 {
   font-size: 54px;
@@ -1759,6 +1834,34 @@ img {
   .aircraft-section {
     padding-top: 70px;
     padding-bottom: 60px;
+  }
+  .charging-section {
+    padding-top: 50px;
+    padding-bottom: 55px;
+  }
+  .charging-heading .outline-label {
+    display: none;
+  }
+  .charging-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    margin-top: 25px;
+  }
+  .charging-copy h2 {
+    font-size: 44px;
+  }
+  .charging-copy > p {
+    max-width: 560px;
+  }
+  .product-gallery {
+    position: static;
+    transform: none;
+    margin: 0 auto;
+    width: max-content;
+  }
+  #product-dialog[data-product="s20"] .product-dialog-visual {
+    display: block;
+    padding-bottom: 18px;
   }
   .collection-heading {
     display: block;

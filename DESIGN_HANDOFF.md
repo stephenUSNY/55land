@@ -30,19 +30,20 @@ concurrent work.
 
 ## Files
 
-| File                    | Purpose                                                      |
-| ----------------------- | ------------------------------------------------------------ |
-| index.html              | Page structure and all English page copy                     |
-| style.css               | Responsive layout and visual system                          |
-| app.js                  | Product dialogs, mobile navigation and local enquiry preview |
-| img/p1-campaign-v2.webp | P1 concept campaign image                                    |
-| img/c5-campaign.webp    | C5 concept campaign image                                    |
-| img/p2-campaign.webp    | P2 road and air concept campaign image                       |
-| img/c30-campaign.webp   | C30 cargo concept campaign image                             |
-| img/s20-campaign.webp   | S20 tail-sitter concept campaign image                       |
+| File                           | Purpose                                                      |
+| ------------------------------ | ------------------------------------------------------------ |
+| index.html                     | Page structure and all English page copy                     |
+| style.css                      | Responsive layout and visual system                          |
+| app.js                         | Product dialogs, mobile navigation and local enquiry preview |
+| img/p1-campaign-v2.webp        | P1 concept campaign image                                    |
+| img/c5-campaign.webp           | C5 concept campaign image                                    |
+| img/p2-campaign.webp           | P2 road and air concept campaign image                       |
+| img/c30-campaign.webp          | C30 cargo concept campaign image                             |
+| img/s20-campaign.webp          | S20 tail-sitter concept campaign image                       |
+| img/s20-charging-campaign.webp | S20 connected ground charging concept campaign image         |
 
 Original images remain in the repository for reference. The new page uses
-only the five campaign WebP images. The images are optimized for web delivery. Generated images are artistic visualizations based on the existing
+the six campaign WebP images. The images are optimized for web delivery. Generated images are artistic visualizations based on the existing
 aircraft reference images, not engineering drawings or evidence of built
 aircraft. Aircraft geometry and details must be reviewed by the product team
 before final use.
@@ -53,6 +54,9 @@ before final use.
   imagery, English copy and an enquiry button that selects the correct model.
 - The Aircraft navigation link opens the complete collection. All five
   concepts are visible in the page, with no carousel or filter hiding models.
+- S20 emphasizes the aircraft-and-charging-station connection in its collection
+  card and a dedicated feature section. Its detail dialog opens to the charging
+  concept, with buttons to switch between charging and the standalone aircraft.
 - Partner rows open a topic-specific enquiry form.
 - Required name, email and message fields use native browser validation.
 - The form prepares a local text summary and supports copying and editing.
@@ -105,3 +109,17 @@ same light studio direction as C5. Performance data is intentionally absent.
 The P1 upper tail and nose wordmarks have been enlarged and clarified to read
 55.land. The updated image is p1-campaign-v2.webp; the initial campaign image
 is retained for comparison.
+
+## S20 charging revision
+
+The owner identified the connected charging station as a core selling point.
+The new artwork uses img/s20-charging.jpg as the structural reference and
+img/s20-campaign.webp as the approved finish reference. Preserve the visible
+cable connection to the lower fuselage, the charging pedestal and the upright
+aircraft. No charging speed, compatibility, autonomy or deployment claims are
+made. Full image-generation instructions are in ARTWORK_S20_CHARGING.md.
+
+Verified the charging feature at desktop, 375px phone and 753px tablet widths.
+Image switching works with pointer and keyboard input; S20 enquiries retain
+the selected model, and opening P1 hides the S20-only image controls. The
+charging image and cable remain uncropped at each reviewed width.
