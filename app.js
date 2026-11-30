@@ -32,6 +32,7 @@
       specs: [
         ["Seats", "2, plus luggage"],
         ["Range in the air", "400 km"],
+        ["Cruise speed", "about 160 km/h"],
         ["On the road", "Three wheels"],
       ],
     },
@@ -57,6 +58,7 @@
       specs: [
         ["Payload", "20 to 30 kg"],
         ["Range", "more than 400 km"],
+        ["Cruise speed", "about 100 km/h"],
       ],
     },
     s20: {
