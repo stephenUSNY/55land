@@ -14,7 +14,7 @@
       title: "One seat. Open sky.",
       copy: "Our first focus is a personal flight concept: an open cockpit, a sculpted wing and a distinctive four-fan design. P1 explores the idea of making flight an intensely personal experience.",
       alt: "P1 Solo conceptual aircraft in a dark studio.",
-      image: "img/p1-campaign.webp",
+      image: "img/p1-campaign-v2.webp",
     },
     c5: {
       label: "C5 / LIGHT CARGO",
