@@ -1,234 +1,700 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>55.land — One seat. Open sky.</title>
-<meta name="description" content="55.land builds aircraft for people and cargo in New York. The P1 Solo is a single-seat sport aircraft; the P2 is a two-seat vehicle that drives on the road and takes off straight up.">
-<meta property="og:title" content="55.land — One seat. Open sky.">
-<meta property="og:description" content="The P1 Solo: a single-seat sport aircraft that lifts straight up and flies on its wing. From 55.land, New York.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://55.land/">
-<meta property="og:image" content="https://55.land/img/p1-hero.jpg">
-<meta name="theme-color" content="#0b0c0f">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<header class="top">
-  <div class="wrap">
-    <a class="logo" href="./">55<span>.</span>land</a>
-    <nav>
-      <a class="hide" href="#vehicle">P2</a>
-      <a class="hide" href="#how">How it works</a>
-      <a class="hide" href="#products">Products</a>
-      <a class="hide" href="#district">District 55</a>
-      <a href="#contact">Contact</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101112" />
+    <meta
+      name="description"
+      content="Five aircraft concepts. One expansive ambition. Explore the 55.land family: P1 Solo, P2, C5, C30 and S20 Shuttle."
+    />
+    <meta property="og:title" content="55.land — A New Dimension of Freedom" />
+    <meta
+      property="og:description"
+      content="Personal flight. Cargo connections. Discover the complete 55.land concept aircraft collection."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://55.land/img/p1-campaign-v2.webp"
+    />
+    <title>55.land — A New Dimension of Freedom</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      as="image"
+      href="img/p1-campaign-v2.webp"
+      fetchpriority="high"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="site-header">
+      <a class="wordmark" href="#home" aria-label="55.land home"
+        >55<span class="brand-dot">.</span
+        ><span class="brand-land">land</span></a
+      >
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#aircraft">Aircraft</a>
+        <a href="#p1">P1 Solo</a>
+        <a href="#c5">C5 Cargo</a>
+        <a href="#vision">Our vision</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-contact" href="#partnerships">Partner with us</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Open navigation"
+        >
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+    <nav
+      class="mobile-menu"
+      id="mobile-menu"
+      aria-label="Mobile navigation"
+      hidden
+    >
+      <a href="#aircraft">Aircraft collection</a>
+      <a href="#p1">P1 Solo</a>
+      <a href="#c5">C5 Cargo</a>
+      <a href="#vision">Our vision</a>
+      <a href="#partnerships">Partner with us</a>
     </nav>
-  </div>
-</header>
+    <main id="main">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="img/p1-campaign-v2.webp"
+          alt="P1 Solo concept in graphite, silver and orange, presented in a dramatic dark studio."
+          width="1672"
+          height="941"
+          fetchpriority="high"
+        />
+        <div class="hero-shade"></div>
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">
+            <span class="accent-line"></span
+            ><span>Independent spirit. New York perspective.</span>
+          </p>
+          <h1 id="hero-title">A NEW<br />DIMENSION<br />OF FREEDOM.</h1>
+          <p class="hero-description">
+            A different way to see the world.<br />A new way to move through it.
+          </p>
+          <div class="hero-buttons">
+            <a class="button button-orange" href="#p1">Discover P1</a>
+            <a class="text-link light" href="#aircraft"
+              >Explore the collection</a
+            >
+          </div>
+        </div>
+        <div class="hero-caption">
+          <span>P1 SOLO</span><span>Concept visualization</span>
+        </div>
+        <div class="hero-bottom">
+          <span class="hero-bottom-statement">A new aviation vision.</span>
+          <div>
+            <span class="mini-label">First focus</span
+            ><a href="#p1">P1 / <span>Personal flight</span></a>
+          </div>
+          <div>
+            <span class="mini-label">In parallel</span
+            ><a href="#c5">C5 / <span>Light cargo</span></a>
+          </div>
+          <span class="hero-bottom-note">Concept programs</span>
+        </div>
+      </section>
 
-<div class="hero">
-  <img class="shot" src="img/p1-hero.jpg" width="2400" height="1350" alt="The P1 Solo, a single-seat open-cockpit aircraft with four ducted fans, flying over a forest and a river. The rear wing reads 55.land.">
-  <div class="wrap">
-    <p class="eyebrow">The P1 Solo · 55.land</p>
-    <h1>One seat.<br>Open sky.</h1>
-    <p class="lede">A single-seat sport aircraft for people who would rather fly than be flown. It lifts straight up on four fans, then flies on its wing.</p>
-    <div class="btns">
-      <a class="btn primary" href="#contact">For buyers</a>
-      <a class="btn" href="#contact">For investors</a>
-    </div>
-  </div>
-</div>
+      <section class="introduction section-pad">
+        <p class="eyebrow">The 55.land perspective</p>
+        <h2>
+          Some see the sky.<br /><span class="muted-text"
+            >We see possibility.</span
+          >
+        </h2>
+        <div class="intro-bottom">
+          <p>
+            Personal freedom. Practical purpose. We're exploring what aviation
+            could become when both are designed into it from the beginning.
+          </p>
+          <p class="intro-aside">Five concepts.<br />One expansive ambition.</p>
+        </div>
+      </section>
 
-<div class="wrap">
+      <section class="p1-section" id="p1" aria-labelledby="p1-title">
+        <div class="section-heading section-pad">
+          <div>
+            <p class="eyebrow">
+              <span class="small-square"></span
+              ><span>P1 Solo / Personal flight</span>
+            </p>
+            <h2 id="p1-title">Flight.<br />Made personal.</h2>
+          </div>
+          <div class="section-heading-copy">
+            <p>
+              One seat. An open cockpit. An entirely different relationship with
+              the sky. P1 is our first focus — a concept built around the
+              feeling of flying for yourself.
+            </p>
+            <button class="text-link dark" type="button" data-open-product="p1">
+              Take a closer look
+            </button>
+          </div>
+        </div>
+        <div class="p1-stage">
+          <span class="p1-stage-word" aria-hidden="true">SOLO</span>
+          <img
+            src="img/p1-campaign-v2.webp"
+            width="1672"
+            height="941"
+            alt="The P1 concept: one open cockpit, four ducted lift fans and a sculpted wing."
+            loading="lazy"
+          />
+          <div class="stage-caption">
+            <span>Designed around the individual.</span
+            ><span>Concept visualization</span>
+          </div>
+          <button
+            class="detail-button"
+            type="button"
+            data-open-product="p1"
+            aria-label="View P1 concept details"
+          >
+            <span class="plus-icon" aria-hidden="true">+</span
+            ><span>View concept</span>
+          </button>
+        </div>
+        <div class="design-values section-pad">
+          <div>
+            <h3>A personal perspective.</h3>
+            <p>
+              A single-seat concept with the pilot at the center of the
+              experience.
+            </p>
+          </div>
+          <div>
+            <h3>An open connection.</h3>
+            <p>
+              An open cockpit that brings the idea of flight closer to the
+              senses.
+            </p>
+          </div>
+          <div>
+            <h3>A distinctive form.</h3>
+            <p>Ducted fans and a sculpted wing define the visual direction.</p>
+          </div>
+        </div>
+      </section>
 
-<dl class="stats">
-  <div><dt>1</dt><dd>seat, open cockpit</dd></div>
-  <div><dt>100<small>km</small></dt><dd>per flight</dd></div>
-  <div><dt>40<small>min</small></dt><dd>in the air</dd></div>
-  <div><dt>150<small>km/h</small></dt><dd>cruise speed</dd></div>
-</dl>
+      <section
+        class="c5-section section-pad"
+        id="c5"
+        aria-labelledby="c5-title"
+      >
+        <div class="c5-heading">
+          <p class="eyebrow">
+            <span class="small-square"></span><span>C5 / Light cargo</span>
+          </p>
+          <span class="outline-label">In parallel</span>
+        </div>
+        <div class="c5-top">
+          <h2 id="c5-title">Small aircraft.<br />Wider possibilities.</h2>
+          <p>
+            Alongside P1, we're exploring C5: a compact unmanned aircraft
+            concept for light cargo. A practical expression of the same ambition
+            to make more of the sky.
+          </p>
+        </div>
+        <div class="c5-image-wrap">
+          <img
+            src="img/c5-campaign.webp"
+            width="1672"
+            height="941"
+            loading="lazy"
+            alt="C5 light cargo drone concept with a high wing, four lift propellers and landing skids."
+          /><span class="c5-image-label">Concept visualization</span>
+        </div>
+        <div class="c5-bottom">
+          <div class="c5-tags">
+            <span>Unmanned</span><span>Light cargo</span
+            ><span>Compact by concept</span>
+          </div>
+          <button class="text-link dark" type="button" data-open-product="c5">
+            Explore C5
+          </button>
+        </div>
+      </section>
 
-<section id="vehicle">
-  <p class="eyebrow">The P2</p>
-  <h2>Drive it. Then fly it.</h2>
-  <p class="lede">A two-seat vehicle that lives on the road and leaves it whenever you want. It lifts straight up, flies 400 km on a wing, lands, and drives the last mile.</p>
-  <dl class="stats">
-    <div><dt>2</dt><dd>seats, plus luggage</dd></div>
-    <div><dt>400<small>km</small></dt><dd>through the air, per flight</dd></div>
-    <div><dt>3</dt><dd>wheels on the road</dd></div>
-    <div><dt>0</dt><dd>runways needed</dd></div>
-  </dl>
-  <div class="modes">
-    <div class="mode">
-      <img src="img/road.jpg" width="2400" height="1350" loading="lazy" alt="The vehicle on a two-lane road at dusk, wings folded over the roof.">
-      <div class="txt">
-        <div class="num">On the road</div>
-        <h3>Three wheels, wings folded</h3>
-        <p>It drives in an ordinary traffic lane, two wheels in front and one behind, with its wings folded over the roof.</p>
+      <section
+        class="aircraft-section section-pad"
+        id="aircraft"
+        aria-labelledby="aircraft-title"
+      >
+        <p class="eyebrow">
+          <span class="small-square"></span>The aircraft collection
+        </p>
+        <div class="collection-heading">
+          <h2 id="aircraft-title">One sky.<br />More ways to move.</h2>
+          <p>
+            Five distinct concepts. A shared ambition to expand what flight can
+            mean — for people, for cargo, for the places in between.
+          </p>
+        </div>
+
+        <div class="collection-group">
+          <div class="collection-group-heading">
+            <h3><span>01</span> Personal flight</h3>
+            <p>Freedom, in two forms.</p>
+          </div>
+          <div class="aircraft-grid personal-grid">
+            <article class="aircraft-card">
+              <button
+                type="button"
+                class="aircraft-card-link"
+                data-open-product="p1"
+                aria-label="Explore P1 Solo personal flight concept"
+              >
+                <span class="aircraft-card-visual dark-visual">
+                  <img
+                    src="img/p1-campaign-v2.webp"
+                    alt="P1 Solo open-cockpit aircraft concept in graphite and silver."
+                    width="1672"
+                    height="941"
+                    loading="lazy"
+                  />
+                  <span class="aircraft-status">First focus</span>
+                  <span class="aircraft-image-note">Concept visualization</span>
+                </span>
+                <span class="aircraft-card-heading"
+                  ><span class="aircraft-name">P1 <span>Solo</span></span
+                  ><span class="plus-icon" aria-hidden="true">+</span></span
+                >
+                <span class="aircraft-category"
+                  >Single-seat personal flight</span
+                >
+                <span class="aircraft-description"
+                  >An open cockpit. An individual perspective.</span
+                >
+              </button>
+            </article>
+            <article class="aircraft-card">
+              <button
+                type="button"
+                class="aircraft-card-link"
+                data-open-product="p2"
+                aria-label="Explore P2 road and air concept"
+              >
+                <span class="aircraft-card-visual dark-visual">
+                  <img
+                    src="img/p2-campaign.webp"
+                    alt="P2 two-seat road and air concept with an enclosed cabin, high wing and orange inverted-V tail."
+                    width="1672"
+                    height="941"
+                    loading="lazy"
+                  />
+                  <span class="aircraft-status">Concept study</span>
+                  <span class="aircraft-image-note">Concept visualization</span>
+                </span>
+                <span class="aircraft-card-heading"
+                  ><span class="aircraft-name">P2</span
+                  ><span class="plus-icon" aria-hidden="true">+</span></span
+                >
+                <span class="aircraft-category">Two-seat road & air</span>
+                <span class="aircraft-description"
+                  >A shared journey. A wider sense of freedom.</span
+                >
+              </button>
+            </article>
+          </div>
+        </div>
+
+        <div class="collection-group cargo-group">
+          <div class="collection-group-heading">
+            <h3><span>02</span> Cargo connections</h3>
+            <p>Purpose, across the sky.</p>
+          </div>
+          <div class="aircraft-grid cargo-grid">
+            <article class="aircraft-card">
+              <button
+                type="button"
+                class="aircraft-card-link"
+                data-open-product="c5"
+                aria-label="Explore C5 light cargo concept"
+              >
+                <span class="aircraft-card-visual">
+                  <img
+                    src="img/c5-campaign.webp"
+                    alt="C5 compact light cargo drone concept in white and orange."
+                    width="1672"
+                    height="941"
+                    loading="lazy"
+                  />
+                  <span class="aircraft-status">In parallel</span>
+                  <span class="aircraft-image-note">Concept visualization</span>
+                </span>
+                <span class="aircraft-card-heading"
+                  ><span class="aircraft-name">C5</span
+                  ><span class="plus-icon" aria-hidden="true">+</span></span
+                >
+                <span class="aircraft-category">Light cargo</span>
+                <span class="aircraft-description"
+                  >Compact in form. Practical in purpose.</span
+                >
+              </button>
+            </article>
+            <article class="aircraft-card">
+              <button
+                type="button"
+                class="aircraft-card-link"
+                data-open-product="c30"
+                aria-label="Explore C30 cargo transport concept"
+              >
+                <span class="aircraft-card-visual">
+                  <img
+                    src="img/c30-campaign.webp"
+                    alt="C30 cargo aircraft concept with a white fuselage, twin rotor booms and landing skids."
+                    width="1672"
+                    height="941"
+                    loading="lazy"
+                  />
+                  <span class="aircraft-status">Concept study</span>
+                  <span class="aircraft-image-note">Concept visualization</span>
+                </span>
+                <span class="aircraft-card-heading"
+                  ><span class="aircraft-name">C30</span
+                  ><span class="plus-icon" aria-hidden="true">+</span></span
+                >
+                <span class="aircraft-category">Cargo transport</span>
+                <span class="aircraft-description"
+                  >A larger vision for moving what matters.</span
+                >
+              </button>
+            </article>
+            <article class="aircraft-card">
+              <button
+                type="button"
+                class="aircraft-card-link"
+                data-open-product="s20"
+                aria-label="Explore S20 Shuttle short-hop cargo concept"
+              >
+                <span class="aircraft-card-visual">
+                  <img
+                    src="img/s20-charging-campaign.webp"
+                    alt="S20 Shuttle upright cargo aircraft concept connected by cable to a 55.land charging station."
+                    width="1672"
+                    height="941"
+                    loading="lazy"
+                  />
+                  <span class="aircraft-status">Concept study</span>
+                  <span class="aircraft-image-note">Concept visualization</span>
+                </span>
+                <span class="aircraft-card-heading"
+                  ><span class="aircraft-name">S20 <span>Shuttle</span></span
+                  ><span class="plus-icon" aria-hidden="true">+</span></span
+                >
+                <span class="aircraft-category">Short-hop cargo</span>
+                <span class="aircraft-description"
+                  >Aircraft and ground charging, imagined together.</span
+                >
+              </button>
+            </article>
+          </div>
+        </div>
+        <div class="collection-footer">
+          <p>
+            Concept studies. Designs and applications remain subject to
+            feasibility exploration.
+          </p>
+          <button type="button" class="text-link dark" data-enquiry="general">
+            Discuss the collection
+          </button>
+        </div>
+      </section>
+
+      <section
+        class="charging-section section-pad"
+        id="s20-charging"
+        aria-labelledby="charging-title"
+      >
+        <div class="charging-heading">
+          <p class="eyebrow">
+            <span class="small-square"></span>S20 Shuttle / Charging concept
+          </p>
+          <span class="outline-label">Aircraft + ground charging</span>
+        </div>
+        <div class="charging-grid">
+          <figure class="charging-visual">
+            <img
+              src="img/s20-charging-campaign.webp"
+              width="1672"
+              height="941"
+              loading="lazy"
+              alt="S20 Shuttle standing on its tail fins beside a dedicated 55.land charging pedestal, with a black cable visibly plugged into the lower fuselage."
+            />
+            <figcaption>
+              Aircraft and charging station / Concept visualization
+            </figcaption>
+          </figure>
+          <div class="charging-copy">
+            <h2 id="charging-title">The connection<br />between flights.</h2>
+            <p>
+              The S20 concept brings aircraft and ground charging together. An
+              upright tail-sitter form, a dedicated station, and a direct
+              connection between flights.
+            </p>
+            <button
+              class="text-link dark"
+              type="button"
+              data-open-product="s20"
+            >
+              Explore the charging concept
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="vision-section section-pad" id="vision">
+        <div class="vision-top">
+          <p class="eyebrow">District 55 / Our vision</p>
+          <span class="vision-coordinate"
+            >NEW YORK · <span>LOOKING BEYOND</span></span
+          >
+        </div>
+        <div class="vision-grid">
+          <div class="vision-symbol" aria-hidden="true">
+            <span>55</span><i></i>
+          </div>
+          <div class="vision-copy">
+            <h2>A place for<br />what comes next.</h2>
+            <p>
+              District 55 is our vision for bringing design, engineering and
+              manufacturing thinking together. An aircraft family spanning
+              personal flight and cargo, with P1 as our first focus and C5
+              explored in parallel. We're opening conversations with people who
+              share our ambition for flight.
+            </p>
+            <div class="vision-signoff">
+              <span class="accent-line"></span
+              ><span>Imagined in New York. Open to the world.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="partnerships section-pad" id="partnerships">
+        <p class="eyebrow">Build the next chapter with us</p>
+        <div class="partner-heading">
+          <h2>Great ideas<br />need great partners.</h2>
+          <p>
+            We're at the beginning. We're looking for the right conversations —
+            with manufacturing partners, future operators and investors who
+            think beyond the horizon.
+          </p>
+        </div>
+        <div class="partner-list">
+          <button type="button" data-enquiry="manufacturing">
+            <span class="partner-name">Manufacturing & engineering</span
+            ><span class="partner-description">Help shape what comes next.</span
+            ><span class="partner-action">Connect</span
+            ><span class="plus-icon" aria-hidden="true">+</span>
+          </button>
+          <button type="button" data-enquiry="commercial">
+            <span class="partner-name">Commercial partnerships</span
+            ><span class="partner-description"
+              >Explore future applications.</span
+            ><span class="partner-action">Connect</span
+            ><span class="plus-icon" aria-hidden="true">+</span>
+          </button>
+          <button type="button" data-enquiry="investment">
+            <span class="partner-name">Investment conversations</span
+            ><span class="partner-description"
+              >Be part of the bigger picture.</span
+            ><span class="partner-action">Connect</span
+            ><span class="plus-icon" aria-hidden="true">+</span>
+          </button>
+        </div>
+      </section>
+      <section class="closing section-pad">
+        <p class="eyebrow">55.land / A new dimension of freedom</p>
+        <h2>THE NEXT<br />CHAPTER IS <em>OPEN.</em></h2>
+        <button
+          class="button button-orange"
+          type="button"
+          data-enquiry="general"
+        >
+          Start a conversation
+        </button>
+      </section>
+    </main>
+    <footer class="site-footer section-pad">
+      <div class="footer-top">
+        <a class="wordmark" href="#home" aria-label="55.land home"
+          >55<span class="brand-dot">.</span
+          ><span class="brand-land">land</span></a
+        ><span>NEW YORK</span
+        ><a href="#home" class="text-link light">Back to top</a>
       </div>
-    </div>
-    <div class="mode">
-      <img src="img/stage-3.jpg" width="1920" height="1080" loading="lazy" alt="The vehicle with its wings unfolded, ready to take off.">
-      <div class="txt">
-        <div class="num">In the air</div>
-        <h3>Wings out, straight up</h3>
-        <p>The wings unfold and it rises vertically. No runway and no queue. Once it is up, it flies like an airplane.</p>
+      <div class="footer-bottom">
+        <span>© 2026 55.land</span>
+        <p>
+          P1, P2, C5, C30 and S20 are early-stage concepts. Images are
+          conceptual visualizations. Final designs, specifications and
+          availability remain to be determined.
+        </p>
       </div>
-    </div>
-  </div>
-</section>
+    </footer>
 
-<section id="how">
-  <p class="eyebrow">How it works</p>
-  <h2>From your driveway to 400 km away.</h2>
-  <div class="steps">
-    <div class="step"><div class="num">01 / Drive</div><h3>Leave on three wheels</h3><p>Pull out of the driveway like any other morning.</p></div>
-    <div class="step"><div class="num">02 / Lift off</div><h3>Rise straight up</h3><p>Find open ground. The wings unfold and it climbs vertically.</p></div>
-    <div class="step"><div class="num">03 / Cruise</div><h3>Fly on a wing</h3><p>Over the traffic, in a straight line, for up to 400 km.</p></div>
-    <div class="step"><div class="num">04 / Arrive</div><h3>Land and drive on</h3><p>Touch down, fold the wings, and drive to the door.</p></div>
-  </div>
-</section>
-
-<section class="perf" id="performance">
-  <div>
-    <p class="eyebrow">The P2</p>
-    <h2>Built for two, and a weekend's luggage.</h2>
-    <dl class="spec">
-      <div><dt>Seats</dt><dd>2, plus luggage</dd></div>
-      <div><dt>Range in the air</dt><dd>400 km</dd></div>
-      <div><dt>Takeoff and landing</dt><dd>Vertical</dd></div>
-      <div><dt>On the road</dt><dd>Three wheels</dd></div>
-      <div><dt>Power</dt><dd>Hybrid-electric</dd></div>
-    </dl>
-  </div>
-  <img src="img/hero-fly.jpg" width="2400" height="1350" loading="lazy" alt="The vehicle in flight.">
-</section>
-
-<section id="products">
-  <p class="eyebrow">Products</p>
-  <h2>Five aircraft. One family.</h2>
-  <p class="lede">Two for people. Three for cargo.</p>
-  <div class="stages duo">
-    <div class="stage goal">
-      <img src="img/stage-3.jpg" width="1920" height="1080" loading="lazy" alt="The P2, a two-seat vehicle with three road wheels and a long wing.">
-      <div class="txt">
-        <div class="num">P2 · People</div>
-        <h3>Two seats, road and air</h3>
-        <p>Two people and their luggage. It drives on three wheels, takes off vertically, and flies 400 km.</p>
+    <dialog
+      class="product-dialog"
+      id="product-dialog"
+      aria-labelledby="product-dialog-title"
+    >
+      <button
+        type="button"
+        class="dialog-close"
+        data-close-dialog
+        aria-label="Close dialog"
+      >
+        ×
+      </button>
+      <div class="product-dialog-visual">
+        <img id="product-dialog-image" src="img/p1-campaign-v2.webp" alt="" />
+        <div
+          class="product-gallery"
+          id="product-gallery"
+          role="group"
+          aria-label="S20 concept views"
+          hidden
+        >
+          <button
+            type="button"
+            data-product-view="aircraft"
+            aria-controls="product-dialog-image"
+            aria-pressed="false"
+          >
+            Aircraft
+          </button>
+          <button
+            type="button"
+            data-product-view="charging"
+            aria-controls="product-dialog-image"
+            aria-pressed="true"
+          >
+            Charging concept
+          </button>
+        </div>
       </div>
-    </div>
-    <div class="stage">
-      <img src="img/p1.jpg" width="1920" height="1080" loading="lazy" alt="The P1 Solo, a single-seat aircraft with four ducted fans and a swept wing.">
-      <div class="txt">
-        <div class="num">P1 · Sport</div>
-        <h3>Solo</h3>
-        <p>One seat and an open cockpit. About 100 km and 40 minutes per flight, at 150 km/h.</p>
+      <div class="product-dialog-content">
+        <p class="eyebrow" id="product-dialog-label"></p>
+        <h2 id="product-dialog-title"></h2>
+        <p id="product-dialog-copy"></p>
+        <p class="concept-note">
+          An early-stage concept. Design and feasibility are being explored;
+          specifications and availability have not been announced.
+        </p>
+        <button class="button button-orange" type="button" id="product-enquiry">
+          Discuss this concept
+        </button>
       </div>
-    </div>
-  </div>
-  <div class="stages trio">
-    <div class="stage">
-      <img src="img/stage-2.jpg" width="1920" height="1080" loading="lazy" alt="The C30 cargo aircraft beside a stack of parcels.">
-      <div class="txt">
-        <div class="num">C30 · Freight</div>
-        <h3>Heavy cargo</h3>
-        <p>20 to 30 kg of cargo over more than 400 km, with no runway at either end.</p>
+    </dialog>
+    <dialog
+      class="enquiry-dialog"
+      id="enquiry-dialog"
+      aria-labelledby="enquiry-title"
+    >
+      <button
+        type="button"
+        class="dialog-close"
+        data-close-dialog
+        aria-label="Close dialog"
+      >
+        ×
+      </button>
+      <div class="enquiry-heading">
+        <p class="eyebrow">Connect with 55.land</p>
+        <h2 id="enquiry-title">Let's talk flight.</h2>
+        <p>
+          Tell us a little about yourself and the conversation you'd like to
+          start.
+        </p>
       </div>
-    </div>
-    <div class="stage">
-      <img src="img/s20.jpg" width="1920" height="1080" loading="lazy" alt="The S20 Shuttle standing on its tail fins, a cylindrical cargo aircraft with four wings in an X, with a parcel beside it.">
-      <div class="txt">
-        <div class="num">S20 · Short hops</div>
-        <h3>Shuttle</h3>
-        <p>20 kg of cargo on hops of about 45 km. It lands standing up, recharges in about 20 minutes, and goes again.</p>
+      <form id="enquiry-form">
+        <div class="form-grid">
+          <label
+            ><span>Your name</span
+            ><input
+              name="name"
+              autocomplete="name"
+              required
+              maxlength="100" /></label
+          ><label
+            ><span>Email</span
+            ><input
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              maxlength="254"
+          /></label>
+        </div>
+        <label
+          ><span>Company / organization</span
+          ><input name="company" autocomplete="organization" maxlength="150"
+        /></label>
+        <label
+          ><span>I'm interested in</span
+          ><span class="select-wrap"
+            ><select name="interest" id="interest">
+              <option value="manufacturing">Manufacturing & engineering</option>
+              <option value="commercial">Commercial partnerships</option>
+              <option value="investment">Investment conversations</option>
+              <option value="p1">P1 personal flight</option>
+              <option value="p2">P2 road & air</option>
+              <option value="c5">C5 light cargo</option>
+              <option value="c30">C30 cargo transport</option>
+              <option value="s20">S20 Shuttle short-hop cargo</option>
+              <option value="general">A new conversation</option>
+            </select></span
+          ></label
+        >
+        <label
+          ><span>Your message</span
+          ><textarea
+            name="message"
+            rows="3"
+            required
+            maxlength="2500"
+          ></textarea>
+        </label>
+        <p class="form-note">
+          Design preview: your enquiry stays in this browser. Nothing is sent or
+          stored on a server.
+        </p>
+        <button type="submit" class="button button-orange">
+          Prepare enquiry
+        </button>
+      </form>
+      <div id="enquiry-result" hidden>
+        <p class="result-label">Your enquiry is ready.</p>
+        <p class="result-subtitle">
+          You can copy the text below. This preview has not sent it.
+        </p>
+        <pre id="enquiry-summary"></pre>
+        <div class="result-actions">
+          <button type="button" class="button button-orange" id="copy-enquiry">
+            Copy enquiry</button
+          ><button type="button" class="text-link dark" id="edit-enquiry">
+            Edit enquiry
+          </button>
+        </div>
+        <p id="copy-status" role="status"></p>
       </div>
-    </div>
-    <div class="stage">
-      <img src="img/stage-1.jpg" width="1920" height="1080" loading="lazy" alt="The C5 cargo aircraft beside a parcel.">
-      <div class="txt">
-        <div class="num">C5 · Parcels</div>
-        <h3>Light cargo</h3>
-        <p>5 kg of cargo, about 130 km per flight, in an aircraft that weighs under 55 lb.</p>
-      </div>
-    </div>
-  </div>
-  <figure class="family">
-    <img src="img/lineup.jpg" width="2400" height="1200" loading="lazy" alt="The five aircraft in a line: C5, C30, P2 in the centre, P1 and S20.">
-    <figcaption>The lineup, at the same scale.</figcaption>
-  </figure>
-</section>
-
-<section class="perf" id="shuttle">
-  <img src="img/s20-charging.jpg" width="1800" height="1350" loading="lazy" alt="The S20 Shuttle standing on its tail fins, plugged into a 55.land charging post, with a parcel beside it.">
-  <div>
-    <p class="eyebrow">The S20 Shuttle</p>
-    <h2>Land. Plug in. Go again.</h2>
-    <p class="lede">Built for short routes flown many times a day. It takes off and lands standing up, next to its own charging post, and is ready for the next hop in about twenty minutes.</p>
-    <dl class="spec">
-      <div><dt>Carries</dt><dd>20 kg of cargo</dd></div>
-      <div><dt>Distance per flight</dt><dd>about 45 km</dd></div>
-      <div><dt>Cruise speed</dt><dd>about 115 km/h</dd></div>
-      <div><dt>Recharge</dt><dd>about 20 minutes to 80%</dd></div>
-      <div><dt>Takeoff weight</dt><dd>about 70 kg</dd></div>
-      <div><dt>Power</dt><dd>Electric</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section id="why-now">
-  <p class="eyebrow">Why now</p>
-  <h2>The pieces finally exist.</h2>
-  <div class="cards">
-    <div class="card"><h3>Electric lift works</h3><p>Electric motors are now light and reliable enough to lift a vehicle straight off the ground.</p></div>
-    <div class="card"><h3>Computers do the flying</h3><p>Flight computers hold a vehicle steady through takeoff, transition and landing, so the hard part is automatic.</p></div>
-    <div class="card"><h3>The rules are opening</h3><p>In 2024 the FAA added powered-lift, its first new category of aircraft in nearly 80 years: aircraft that take off like a helicopter and fly like an airplane.</p></div>
-  </div>
-</section>
-
-<section class="district" id="district">
-  <div class="big55">55</div>
-  <div>
-    <p class="eyebrow">District 55</p>
-    <h2>Flight for everyone.</h2>
-    <p class="lede">We are a young team building a precision-manufacturing base for aircraft in New York. Research, design, machining and flight testing, all in one place. We call it District 55.</p>
-    <p class="lede">We believe flying should not belong to a few. Everything we make is meant to turn travel by air into something everyone can use.</p>
-    <ul class="values">
-      <li>Safe</li>
-      <li>Affordable</li>
-      <li>Efficient</li>
-      <li>Free to go anywhere</li>
-    </ul>
-  </div>
-</section>
-
-<div class="cta" id="contact">
-  <p class="eyebrow">Contact</p>
-  <h2>Talk to us.</h2>
-  <div class="two">
-    <div>
-      <h3>Buyers</h3>
-      <p>Tell us which aircraft fits your work, or where you would drive and fly a P2.</p>
-    </div>
-    <div>
-      <h3>Investors</h3>
-      <p>Five products, one technology, and a base in New York to build them. Talk to us about the plan.</p>
-    </div>
-  </div>
-  <address class="office">
-    <span>Office</span>
-    55.land<br>
-    New York
-  </address>
-</div>
-
-<footer>
-  <span>© 2026 55.land · New York</span>
-  <span>Performance figures are design targets. Images are concept renderings.</span>
-</footer>
-
-</div>
-</body>
+    </dialog>
+  </body>
 </html>
