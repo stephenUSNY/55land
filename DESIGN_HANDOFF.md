@@ -3,11 +3,14 @@
 ## Direction
 
 An English-only aerospace brand experience centered on P1 personal flight,
-with C5 light cargo presented as the parallel program. Graphite, silver,
-white and restrained orange define the visual system.
+with C5 light cargo presented as the parallel program. The complete aircraft
+collection now includes P1 Solo, P2, C5, C30 and S20 Shuttle, organized into
+personal flight and cargo. Graphite, silver, white and restrained orange
+define the visual system.
 
-This is a design preview. Both products remain concepts undergoing feasibility
-exploration. The page deliberately omits range, speed, payload promises,
+This is a design preview. All five products remain early-stage concepts.
+P1 is the first focus and C5 is being explored in parallel; P2, C30 and S20
+are presented as concept studies. The page deliberately omits range, speed, payload promises,
 pricing, delivery dates, certification claims, factory locations, financial
 projections and unverified partner names.
 
@@ -27,23 +30,29 @@ concurrent work.
 
 ## Files
 
-| File                 | Purpose                                                      |
-| -------------------- | ------------------------------------------------------------ |
-| index.html           | Page structure and all English page copy                     |
-| style.css            | Responsive layout and visual system                          |
-| app.js               | Product dialogs, mobile navigation and local enquiry preview |
+| File                    | Purpose                                                      |
+| ----------------------- | ------------------------------------------------------------ |
+| index.html              | Page structure and all English page copy                     |
+| style.css               | Responsive layout and visual system                          |
+| app.js                  | Product dialogs, mobile navigation and local enquiry preview |
 | img/p1-campaign-v2.webp | P1 concept campaign image                                    |
-| img/c5-campaign.webp | C5 concept campaign image                                    |
+| img/c5-campaign.webp    | C5 concept campaign image                                    |
+| img/p2-campaign.webp    | P2 road and air concept campaign image                       |
+| img/c30-campaign.webp   | C30 cargo concept campaign image                             |
+| img/s20-campaign.webp   | S20 tail-sitter concept campaign image                       |
 
 Original images remain in the repository for reference. The new page uses
-only the two campaign WebP images. The images are optimized for web delivery. Generated images are artistic visualizations based on the existing
-P1 and C5 reference images, not engineering drawings or evidence of built
+only the five campaign WebP images. The images are optimized for web delivery. Generated images are artistic visualizations based on the existing
+aircraft reference images, not engineering drawings or evidence of built
 aircraft. Aircraft geometry and details must be reviewed by the product team
 before final use.
 
 ## Interaction scope
 
-- P1 and C5 buttons open accessible native dialogs.
+- All five aircraft cards open accessible native dialogs with model-specific
+  imagery, English copy and an enquiry button that selects the correct model.
+- The Aircraft navigation link opens the complete collection. All five
+  concepts are visible in the page, with no carousel or filter hiding models.
 - Partner rows open a topic-specific enquiry form.
 - Required name, email and message fields use native browser validation.
 - The form prepares a local text summary and supports copying and editing.
@@ -64,8 +73,10 @@ Confirm the final brand copy and conceptual imagery with the owner.
 - Local image references and in-page anchor targets were checked.
 - Source content was checked for Chinese text; none is present.
 - Browser review covered desktop, 375px phone and 753px tablet content widths.
-- Product dialogs, mobile menu and English investment enquiry summary were
-  exercised in the browser.
+- All five product dialogs and model-specific enquiry selections were exercised
+  in the browser. The mobile Aircraft collection link and Escape dismissal
+  were checked. The existing English investment enquiry summary was also
+  verified during the initial redesign.
 - Mobile image aspect ratios and horizontal overflow were checked.
 
 ## Artwork direction
@@ -82,6 +93,12 @@ img/stage-1.jpg as references.
   pearl white, graphite and orange in a light industrial studio.
 
 Images are optimized into WebP without changing their composition.
+
+The collection expansion uses img/stage-3.jpg for P2, img/stage-2.jpg for C30
+and img/s20.jpg for S20. P2 preserves the enclosed two-seat, wheeled road/air
+concept in a dark studio. C30 retains its cargo body, twin booms and skids.
+S20 retains its upright tail-sitter silhouette. Both cargo additions use the
+same light studio direction as C5. Performance data is intentionally absent.
 
 ## Artwork revision
 

@@ -16,12 +16,33 @@
       alt: "P1 Solo conceptual aircraft in a dark studio.",
       image: "img/p1-campaign-v2.webp",
     },
+    p2: {
+      label: "P2 / TWO-SEAT ROAD & AIR",
+      title: "A horizon for two.",
+      copy: "P2 is a two-seat concept exploring the relationship between the road and the sky. An enclosed cabin, a high wing and a distinctive wheeled form shape a vision of personal travel with room to share the experience.",
+      alt: "P2 two-seat road and air concept in a dark studio.",
+      image: "img/p2-campaign.webp",
+    },
     c5: {
       label: "C5 / LIGHT CARGO",
       title: "A practical perspective.",
       copy: "C5 is a compact unmanned aircraft concept for light cargo, being explored alongside P1. Its high wing, lift propellers and clean silhouette express an ambition to connect more places through flight.",
       alt: "C5 light cargo drone concept in a light studio.",
       image: "img/c5-campaign.webp",
+    },
+    c30: {
+      label: "C30 / CARGO TRANSPORT",
+      title: "A larger ambition.",
+      copy: "C30 extends the cargo family with a larger aircraft concept. Its dedicated cargo body, high wing and twin-boom silhouette explore a broader role for unmanned flight in moving goods between places.",
+      alt: "C30 cargo aircraft concept with twin rotor booms and landing skids.",
+      image: "img/c30-campaign.webp",
+    },
+    s20: {
+      label: "S20 SHUTTLE / SHORT-HOP CARGO",
+      title: "Closer, by air.",
+      copy: "S20 Shuttle explores short-hop cargo connections through a distinctive tail-sitter concept. An upright stance and a slender winged body offer a different design perspective within the 55.land cargo family.",
+      alt: "S20 Shuttle tail-sitter cargo concept standing upright on orange tail fins.",
+      image: "img/s20-campaign.webp",
     },
   };
   function updateProduct() {
