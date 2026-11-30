@@ -32,12 +32,11 @@ concurrent work.
 | index.html           | Page structure and all English page copy                     |
 | style.css            | Responsive layout and visual system                          |
 | app.js               | Product dialogs, mobile navigation and local enquiry preview |
-| img/p1-campaign.webp | P1 concept campaign image                                    |
+| img/p1-campaign-v2.webp | P1 concept campaign image                                    |
 | img/c5-campaign.webp | C5 concept campaign image                                    |
 
 Original images remain in the repository for reference. The new page uses
-only the two campaign WebP images. Their combined size is approximately
-212 KiB. Generated images are artistic visualizations based on the existing
+only the two campaign WebP images. The images are optimized for web delivery. Generated images are artistic visualizations based on the existing
 P1 and C5 reference images, not engineering drawings or evidence of built
 aircraft. Aircraft geometry and details must be reviewed by the product team
 before final use.
@@ -83,3 +82,9 @@ img/stage-1.jpg as references.
   pearl white, graphite and orange in a light industrial studio.
 
 Images are optimized into WebP without changing their composition.
+
+## Artwork revision
+
+The P1 upper tail and nose wordmarks have been enlarged and clarified to read
+55.land. The updated image is p1-campaign-v2.webp; the initial campaign image
+is retained for comparison.
