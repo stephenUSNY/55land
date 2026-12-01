@@ -194,7 +194,16 @@
     event.preventDefault();
     if (!form.reportValidity()) return;
     const data = Object.fromEntries(new FormData(form));
-    document.getElementById("enquiry-summary").textContent = buildSummary(data);
+    const summary = buildSummary(data);
+    const option = [...interest.options].find(
+      (item) => item.value === data.interest,
+    );
+    document.getElementById("enquiry-summary").textContent = summary;
+    window.location.href =
+      "mailto:hello@55.land?subject=" +
+      encodeURIComponent("55.land enquiry: " + option.textContent) +
+      "&body=" +
+      encodeURIComponent(summary);
     document.getElementById("copy-status").textContent = "";
     form.hidden = true;
     result.hidden = false;
@@ -212,7 +221,7 @@
       const status = document.getElementById("copy-status");
       try {
         await navigator.clipboard.writeText(summary.textContent);
-        status.textContent = "Copied. Your enquiry has not been sent.";
+        status.textContent = "Copied. Send it to hello@55.land.";
       } catch (_) {
         const selection = window.getSelection();
         const range = document.createRange();
