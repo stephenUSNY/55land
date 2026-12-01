@@ -662,18 +662,23 @@
             maxlength="2500"
           ></textarea>
         </label>
+        <div class="hp-field" aria-hidden="true">
+          <label
+            >Website<input name="website" tabindex="-1" autocomplete="off"
+          /></label>
+        </div>
         <p class="form-note">
-          Sending opens your email app with this message addressed to
+          Your enquiry is sent to
           <a href="mailto:hello@55.land">hello@55.land</a>.
         </p>
         <button type="submit" class="button button-orange">
-          Send by email
+          Send enquiry
         </button>
       </form>
       <div id="enquiry-result" hidden>
-        <p class="result-label">Your enquiry is ready.</p>
+        <p class="result-label">We could not send your enquiry.</p>
         <p class="result-subtitle">
-          If your email app did not open, copy the text below and send it to
+          Please copy the text below and email it to
           <a href="mailto:hello@55.land">hello@55.land</a>.
         </p>
         <pre id="enquiry-summary"></pre>

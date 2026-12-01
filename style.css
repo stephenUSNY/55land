@@ -1982,3 +1982,16 @@ img {
   text-decoration: none;
   border-bottom: 1px solid currentColor;
 }
+
+/* enquiry form: field left empty by people, filled by bots */
+.hp-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.button:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}

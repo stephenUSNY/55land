@@ -190,24 +190,60 @@
   document
     .getElementById("product-enquiry")
     .addEventListener("click", () => openEnquiry(activeProduct));
-  form.addEventListener("submit", (event) => {
+  const ENQUIRY_ENDPOINT =
+    "https://script.google.com/macros/s/AKfycbwJYHzcLdLwrbAvtbQfZWFN19gbcCStis7jyat2tNFLJqG8Cq0pNam_OP7fRCK40FEzkQ/exec";
+  const submitButton = form.querySelector('button[type="submit"]');
+  const resultLabel = result.querySelector(".result-label");
+  const resultSubtitle = result.querySelector(".result-subtitle");
+  const resultActions = result.querySelector(".result-actions");
+  const failedLabel = resultLabel.textContent;
+  const failedSubtitle = resultSubtitle.innerHTML;
+  let sending = false;
+  form.addEventListener("submit", async (event) => {
     event.preventDefault();
-    if (!form.reportValidity()) return;
+    if (sending || !form.reportValidity()) return;
     const data = Object.fromEntries(new FormData(form));
-    const summary = buildSummary(data);
     const option = [...interest.options].find(
       (item) => item.value === data.interest,
     );
-    document.getElementById("enquiry-summary").textContent = summary;
-    window.location.href =
-      "mailto:hello@55.land?subject=" +
-      encodeURIComponent("55.land enquiry: " + option.textContent) +
-      "&body=" +
-      encodeURIComponent(summary);
+    document.getElementById("enquiry-summary").textContent = buildSummary(data);
     document.getElementById("copy-status").textContent = "";
+    sending = true;
+    submitButton.disabled = true;
+    submitButton.textContent = "Sending…";
+    let sent = false;
+    try {
+      const response = await fetch(ENQUIRY_ENDPOINT, {
+        method: "POST",
+        body: new URLSearchParams({
+          name: data.name,
+          email: data.email,
+          company: data.company || "",
+          interest: option.textContent,
+          message: data.message,
+          website: data.website || "",
+        }),
+      });
+      sent = (await response.json()).result === "ok";
+    } catch (_) {
+      sent = false;
+    }
+    sending = false;
+    submitButton.disabled = false;
+    submitButton.textContent = "Send enquiry";
+    if (sent) {
+      resultLabel.textContent = "Thank you. Your enquiry has been sent.";
+      resultSubtitle.textContent =
+        "We will reply to the email address you gave. Here is a copy of what you sent.";
+      form.reset();
+    } else {
+      resultLabel.textContent = failedLabel;
+      resultSubtitle.innerHTML = failedSubtitle;
+    }
+    resultActions.hidden = sent;
     form.hidden = true;
     result.hidden = false;
-    document.getElementById("copy-enquiry").focus();
+    if (!sent) document.getElementById("copy-enquiry").focus();
   });
   document.getElementById("edit-enquiry").addEventListener("click", () => {
     form.hidden = false;
