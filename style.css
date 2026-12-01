@@ -1995,3 +1995,36 @@ img {
   opacity: 0.6;
   cursor: progress;
 }
+
+/* footer address and email: own row on narrow screens, stacked on phones */
+.footer-contact {
+  text-align: center;
+  line-height: 1.9;
+}
+@media (max-width: 860px) {
+  .footer-top {
+    flex-wrap: wrap;
+    row-gap: 26px;
+  }
+  .footer-top > .wordmark {
+    margin-right: auto;
+  }
+  .footer-top > .footer-contact {
+    display: block;
+    order: 3;
+    flex-basis: 100%;
+    text-align: left;
+  }
+}
+@media (max-width: 520px) {
+  .footer-top > .footer-contact {
+    font-size: 11px;
+  }
+  .footer-contact > span:first-child,
+  .footer-contact > a {
+    display: table;
+  }
+  .footer-contact-dot {
+    display: none;
+  }
+}
