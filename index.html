@@ -6,19 +6,22 @@
     <meta name="theme-color" content="#101112" />
     <meta
       name="description"
-      content="Five aircraft. One family. Explore the 55.land collection: P1 Solo, P2, C5, C30 and S20 Shuttle."
+      content="Meet P2, a two-seat aircraft concept from 55.land. Explore P1 Solo, C5, C30 and S20 Shuttle, and find out how to partner with us."
     />
-    <meta property="og:title" content="55.land — A New Dimension of Freedom" />
+    <meta property="og:title" content="55.land — P2 | Flight for two" />
     <meta
       property="og:description"
-      content="Personal flight. Cargo connections. Discover the complete 55.land aircraft collection."
+      content="Explore P2 in pearl white, a two-seat aircraft concept from 55.land, and discover the full collection."
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:image"
-      content="https://55.land/img/p1-campaign-v2.webp"
-    />
-    <title>55.land — A New Dimension of Freedom</title>
+    <meta property="og:url" content="https://55.land/" />
+    <meta property="og:site_name" content="55.land" />
+    <meta property="og:image" content="https://55.land/img/p2-share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="55.land P2 in pearl white. Flight for two. Design concept." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>55.land — P2 | Flight for two</title>
     <link rel="icon" href="favicon.ico" sizes="48x48" />
     <link rel="icon" href="favicon-96.png" type="image/png" sizes="96x96" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -26,9 +29,10 @@
     <link
       rel="preload"
       as="image"
-      href="img/p1-campaign-v2.webp"
+      href="img/p2-pearl.webp"
       fetchpriority="high"
     />
+    <link rel="preload" as="font" type="font/woff" href="fonts/cormorant-latin.woff" crossorigin />
     <link rel="stylesheet" href="style.css" />
     <script src="app.js" defer></script>
   </head>
@@ -40,9 +44,10 @@
         ><span class="brand-land">land</span></a
       >
       <nav class="desktop-nav" aria-label="Main navigation">
-        <a href="#aircraft">Aircraft</a>
+        <a href="#p2">P2</a>
         <a href="#p1">P1 Solo</a>
         <a href="#c5">C5 Cargo</a>
+        <a href="#aircraft">All aircraft</a>
         <a href="#vision">Our vision</a>
       </nav>
       <div class="header-actions">
@@ -64,68 +69,88 @@
       aria-label="Mobile navigation"
       hidden
     >
-      <a href="#aircraft">Aircraft collection</a>
+      <a href="#p2">P2</a>
       <a href="#p1">P1 Solo</a>
       <a href="#c5">C5 Cargo</a>
+      <a href="#aircraft">All aircraft</a>
       <a href="#vision">Our vision</a>
       <a href="#partnerships">Partner with us</a>
     </nav>
     <main id="main">
-      <section class="hero" id="home" aria-labelledby="hero-title">
-        <img
-          class="hero-image"
-          src="img/p1-campaign-v2.webp"
-          alt="The P1 Solo in graphite, silver and orange, presented in a dramatic dark studio."
-          width="1672"
-          height="941"
-          fetchpriority="high"
-        />
-        <div class="hero-shade"></div>
-        <div class="hero-copy">
-          <p class="eyebrow hero-eyebrow">
-            <span class="accent-line"></span
-            ><span>Independent spirit. New York perspective.</span>
-          </p>
-          <h1 id="hero-title">A NEW<br />DIMENSION<br />OF FREEDOM.</h1>
-          <p class="hero-description">
-            A different way to see the world.<br />A new way to move through it.
-          </p>
-          <div class="hero-buttons">
-            <a class="button button-orange" href="#p1">Discover P1</a>
-            <a class="text-link light" href="#aircraft"
-              >Explore the collection</a
-            >
-          </div>
+      <section class="p2-hero section-pad" id="home" aria-labelledby="hero-title">
+        <div class="p2-heading">
+          <p class="p2-kicker"><strong>P2</strong> <span>Design concept</span></p>
+          <h1 id="hero-title"><span class="sr-only">P2. </span>Flight <br />for two<span>.</span></h1>
         </div>
-        <div class="hero-caption">
-          <span>P1 SOLO</span><span>Personal flight</span>
+        <div class="p2-stage" id="p2-stage">
+          <img
+            src="img/p2-pearl.webp" width="1536" height="1024"
+            alt="Pearl white P2 seen from the front left, with a gold-trimmed canopy, four wing ducts and two elevated rear fans."
+            fetchpriority="high" data-view="front" class="is-current"
+          />
+          <img
+            src="img/p2-profile.webp" width="1536" height="1024"
+            alt="The P2 from above the left side, showing two pairs of straight wings with rounded tips."
+            fetchpriority="low" data-view="side" aria-hidden="true"
+          />
+          <img
+            src="img/p2-aft.webp" width="1536" height="1024"
+            alt="The P2 from the rear, looking between the two fans mounted above the wings."
+            fetchpriority="low" data-view="rear" aria-hidden="true"
+          />
         </div>
-        <div class="hero-bottom">
-          <span class="hero-bottom-statement">A new aviation vision.</span>
-          <div>
-            <span class="mini-label">For people</span
-            ><a href="#p1">P1 / <span>Personal flight</span></a>
+        <a class="button p2-discover" href="#p2">Discover P2</a>
+        <div class="p2-tools">
+          <a href="#aircraft" class="p2-collection">
+            <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.3">
+              <path d="M1 1h7v7H1zM12 1h7v7h-7zM1 12h7v7H1zM12 12h7v7h-7z" />
+            </svg>
+            All five aircraft
+          </a>
+          <div class="p2-view-controls">
+            <div class="p2-views" role="group" aria-label="P2 viewing angle">
+              <button type="button" data-angle="front" aria-label="Front quarter" aria-pressed="true" aria-controls="p2-stage">
+                <img src="img/p2-pearl.webp" alt="" width="90" height="60" />
+              </button>
+              <button type="button" data-angle="side" aria-label="Side view" aria-pressed="false" aria-controls="p2-stage">
+                <img src="img/p2-profile.webp" alt="" width="90" height="60" />
+              </button>
+              <button type="button" data-angle="rear" aria-label="Rear quarter" aria-pressed="false" aria-controls="p2-stage">
+                <img src="img/p2-aft.webp" alt="" width="90" height="60" />
+              </button>
+            </div>
+            <button type="button" class="p2-expand" aria-label="Enlarge P2 gallery" aria-haspopup="dialog" aria-controls="p2-lightbox">
+              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.6" fill="none">
+                <path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/>
+              </svg>
+            </button>
           </div>
-          <div>
-            <span class="mini-label">For cargo</span
-            ><a href="#c5">C5 / <span>Light cargo</span></a>
-          </div>
-          <span class="hero-bottom-note">Five aircraft</span>
         </div>
       </section>
 
-      <section class="introduction section-pad">
-        <p class="eyebrow">The 55.land perspective</p>
-        <h2>
-          Some see the sky.<br /><span class="muted-text"
-            >We see possibility.</span
-          >
-        </h2>
-        <div class="intro-bottom">
-          <p>
-            Personal freedom. Practical purpose. We design aircraft with both built in from the start.
-          </p>
-          <p class="intro-aside">Five aircraft.<br />One expansive ambition.</p>
+      <section class="p2-design" id="p2" aria-labelledby="p2-title">
+        <div class="p2-map">
+          <img src="img/p2-profile.webp" alt="P2 from above, with its nose pointing left." width="1536" height="1024" loading="lazy" />
+          <button type="button" data-feature="cabin" aria-label="Show cabin detail" aria-controls="detail-cabin" aria-pressed="true"></button>
+          <button type="button" data-feature="wing" aria-label="Show wing detail" aria-controls="detail-wing" aria-pressed="false"></button>
+          <button type="button" data-feature="fans" aria-label="Show rear fan detail" aria-controls="detail-fans" aria-pressed="false"></button>
+        </div>
+        <div class="p2-insight">
+          <p class="eyebrow">The P2 design</p>
+          <h2 id="p2-title">Side by side.</h2>
+          <div class="p2-feature">
+            <h3><button type="button" data-feature="cabin" aria-expanded="true" aria-controls="detail-cabin">Panoramic cabin</button></h3>
+            <p id="detail-cabin">Both seats face forward beneath a single curved canopy. A fine line of champagne gold traces the edge of the glass.</p>
+          </div>
+          <div class="p2-feature">
+            <h3><button type="button" data-feature="wing" aria-expanded="false" aria-controls="detail-wing">Integrated lift fans</button></h3>
+            <p id="detail-wing" hidden>Each of the four wings curves around a circular opening for the lift fans. The rounded tips echo the shape of the ducts.</p>
+          </div>
+          <div class="p2-feature">
+            <h3><button type="button" data-feature="fans" aria-expanded="false" aria-controls="detail-fans">Twin rear fans</button></h3>
+            <p id="detail-fans" hidden>Two fans sit above the rear wings, one on either side of the cabin. They provide forward thrust in the P2 concept.</p>
+          </div>
+          <button type="button" class="text-link dark" data-enquiry="p2">Discuss P2 with us</button>
         </div>
       </section>
 
@@ -286,28 +311,27 @@
                 type="button"
                 class="aircraft-card-link"
                 data-open-product="p2"
-                aria-label="Explore P2 road and air"
+                aria-label="Explore the P2 two-seat concept"
               >
                 <span class="aircraft-card-visual dark-visual">
                   <img
-                    src="img/p2-campaign.webp"
-                    alt="P2 two-seat road and air vehicle with an enclosed cabin, high wing and orange inverted-V tail."
-                    width="1672"
-                    height="941"
+                    src="img/p2-aft.webp"
+                    alt="Pearl white P2 with a tinted canopy and twin fans above the rear wings."
+                    width="1536"
+                    height="1024"
                     loading="lazy"
                   />
-                  <span class="aircraft-status">Road &amp; air</span>
-                  
+                  <span class="aircraft-status">Concept</span>
                 </span>
                 <span class="aircraft-card-heading"
                   ><span class="aircraft-name">P2</span
                   ><span class="plus-icon" aria-hidden="true">+</span></span
                 >
-                <span class="aircraft-category">Two-seat road & air</span>
+                <span class="aircraft-category">Two-seat personal flight</span>
                 <span class="aircraft-description"
-                  >A shared journey. A wider sense of freedom.</span
+                  >Side by side under a panoramic canopy.</span
                 >
-                <span class="aircraft-specs"><span>2 seats</span><span>400 km</span><span>160 km/h</span></span>
+                <span class="aircraft-specs"><span>2 seats</span><span>4 lift ducts</span><span>Twin rear fans</span></span>
               </button>
             </article>
           </div>
@@ -544,6 +568,10 @@
       </div>
     </footer>
 
+    <dialog id="p2-lightbox" aria-label="P2 concept gallery">
+      <button type="button" class="dialog-close" aria-label="Close gallery" data-close-dialog autofocus>×</button>
+      <img id="p2-enlarged" alt="" width="1536" height="1024" />
+    </dialog>
     <dialog
       class="product-dialog"
       id="product-dialog"
@@ -648,7 +676,7 @@
               <option value="commercial">Commercial partnerships</option>
               <option value="investment">Investment conversations</option>
               <option value="p1">P1 personal flight</option>
-              <option value="p2">P2 road & air</option>
+              <option value="p2">P2 two-seat concept</option>
               <option value="c5">C5 light cargo</option>
               <option value="c30">C30 cargo transport</option>
               <option value="s20">S20 Shuttle short-hop cargo</option>

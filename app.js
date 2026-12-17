@@ -24,16 +24,17 @@
       ],
     },
     p2: {
-      label: "P2 / TWO-SEAT ROAD & AIR",
-      title: "A horizon for two.",
-      copy: "P2 is a two-seat vehicle for the road and the sky. An enclosed cabin, a high wing and three wheels: personal travel with room to share the experience.",
-      alt: "P2 two-seat road and air vehicle in a dark studio.",
-      image: "img/p2-campaign.webp",
+      label: "P2 / PERSONAL FLIGHT",
+      title: "Flight for two.",
+      copy: "P2 is a two-seat aircraft concept. The enclosed cabin sits between two pairs of wings, with a clear view ahead for both occupants.",
+      alt: "P2 in pearl white with a dark canopy and champagne gold detailing.",
+      image: "img/p2-pearl.webp",
+      specsLabel: "Design overview",
       specs: [
-        ["Seats", "2, plus luggage"],
-        ["Range in the air", "400 km"],
-        ["Cruise speed", "about 160 km/h"],
-        ["On the road", "Three wheels"],
+        ["Seating", "Two, side by side"],
+        ["Cabin", "Enclosed"],
+        ["Lift", "Four wing ducts"],
+        ["Forward thrust", "Twin rear fans"],
       ],
     },
     c5: {
@@ -83,12 +84,87 @@
       },
     },
   };
+  // Keep the three-quarter, side and rear views in sync with the expanded gallery.
+  const stage = document.getElementById("p2-stage");
+  const shots = [...stage.querySelectorAll("[data-view]")];
+  const controls = document.querySelector(".p2-views");
+  const lightbox = document.getElementById("p2-lightbox");
+  const enlarged = document.getElementById("p2-enlarged");
+  const enlargedControls = controls.cloneNode(true);
+  enlargedControls.querySelectorAll("button").forEach((button) => {
+    button.setAttribute("aria-controls", enlarged.id);
+  });
+  lightbox.append(enlargedControls);
+
+  let angle = 0;
+  function showAngle(index) {
+    angle = (index + shots.length) % shots.length;
+    const current = shots[angle];
+    shots.forEach((img) => {
+      img.classList.toggle("is-current", img === current);
+      img.setAttribute("aria-hidden", String(img !== current));
+    });
+    document.querySelectorAll("[data-angle]").forEach((button) => {
+      button.setAttribute("aria-pressed", String(button.dataset.angle === current.dataset.view));
+    });
+    enlarged.src = current.src;
+    enlarged.alt = current.alt;
+  }
+  [controls, enlargedControls].forEach((group) => {
+    group.querySelectorAll("button").forEach((button, index) => {
+      button.addEventListener("click", () => showAngle(index));
+    });
+  });
+  document.querySelector(".p2-expand").addEventListener("click", () => {
+    showAngle(angle);
+    lightbox.showModal();
+    syncModalState();
+  });
+  document.addEventListener("keydown", (event) => {
+    if (!["ArrowLeft", "ArrowRight"].includes(event.key) || event.altKey || event.metaKey || event.ctrlKey) return;
+    if (!lightbox.open && (document.querySelector("dialog[open]") ||
+        !mobileMenu.hidden || stage.getBoundingClientRect().bottom < window.innerHeight * 0.5)) return;
+    event.preventDefault();
+    showAngle(angle + (event.key === "ArrowLeft" ? -1 : 1));
+    const group = event.target.closest(".p2-views");
+    if (group) group.querySelector('[aria-pressed="true"]').focus({ preventScroll: true });
+  });
+  [stage, enlarged].forEach((surface) => {
+    let start;
+    surface.addEventListener("touchstart", (event) => {
+      start = event.touches.length === 1 ? event.touches[0] : null;
+    }, { passive: true });
+    surface.addEventListener("touchend", (event) => {
+      if (!start || event.touches.length) return;
+      const dx = event.changedTouches[0].clientX - start.clientX;
+      const dy = event.changedTouches[0].clientY - start.clientY;
+      if (Math.abs(dx) > Math.max(40, 1.5 * Math.abs(dy))) showAngle(angle + (dx < 0 ? 1 : -1));
+      start = null;
+    }, { passive: true });
+  });
+
+  // Image markers and the design index are two ways to inspect the same part.
+  const features = document.querySelectorAll("[data-feature]");
+  features.forEach((control) => {
+    control.addEventListener("click", () => {
+      const name = control.dataset.feature;
+      const collapse = control.getAttribute("aria-expanded") === "true";
+      features.forEach((item) => {
+        const selected = item.dataset.feature === name && !collapse;
+        const state = item.hasAttribute("aria-expanded") ? "aria-expanded" : "aria-pressed";
+        item.setAttribute(state, String(selected));
+        document.getElementById(item.getAttribute("aria-controls")).hidden = !selected;
+      });
+    });
+  });
+
   function updateProduct() {
     const product = products[activeProduct];
     productDialog.dataset.product = activeProduct;
     document.getElementById("product-dialog-label").textContent = product.label;
     document.getElementById("product-dialog-title").textContent = product.title;
     document.getElementById("product-dialog-copy").textContent = product.copy;
+    productDialog.querySelector(".product-specs-label").textContent = product.specsLabel || "Design targets";
     const specs = document.getElementById("product-dialog-specs");
     specs.replaceChildren(
       ...product.specs.map(([term, value]) => {
@@ -173,6 +249,7 @@
       activeProduct = button.dataset.openProduct;
       updateProduct();
       productDialog.showModal();
+      productDialog.scrollTop = 0;
       syncModalState();
     });
   });
@@ -280,8 +357,8 @@
       mobileMenu.hidden ? "Open navigation" : "Close navigation",
     );
   });
-  mobileMenu
-    .querySelectorAll("a")
+  document
+    .querySelectorAll(".mobile-menu a, .site-header a")
     .forEach((link) => link.addEventListener("click", closeMenu));
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && !mobileMenu.hidden) {
