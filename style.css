@@ -1983,6 +1983,81 @@ img {
 .p2-insight .text-link:hover, .p2-feature button:hover {
   color: #825827;
 }
+#detail-cabin a {
+  display: table;
+  margin-top: 0.65rem;
+  color: #755127;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+.p2-boarding {
+  scroll-margin-top: -85px;
+  padding: clamp(22px, 3vw, 52px) 0;
+  background: #0c151e;
+  color: #f5f3ef;
+}
+.boarding-sheet {
+  display: block;
+  width: min(96%, max(1060px, 133svh), 1480px);
+  margin: auto;
+  cursor: zoom-in;
+}
+.boarding-plan { display: block; }
+.boarding-profile { display: none; }
+.boarding-expand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  gap: 0.6rem;
+  color: #e9be87;
+  font-size: 0.95rem;
+}
+.boarding-sheet:hover .boarding-expand { color: white; }
+.boarding-sheet:focus-visible { outline-color: #e9be87; }
+@media (min-width: 801px) {
+  .boarding-intro {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+@media (max-width: 800px) {
+  .p2-boarding { padding-block: 44px 28px; }
+  .boarding-intro {
+    margin: 0 auto 20px;
+    padding-inline: var(--gutter);
+    max-width: 620px;
+    color: #c4d0da;
+  }
+  .boarding-intro .eyebrow { color: #e9be87; }
+  .boarding-intro h2 {
+    font: 400 clamp(3rem, 11vw, 4rem)/1 "Cormorant", "Times New Roman", serif;
+    letter-spacing: -0.055em;
+    color: #f5f3ef;
+    margin: 14px 0 16px;
+  }
+  /* Stack the two drawings from the same 2560 × 1620 sheet on small screens. */
+  .boarding-sheet { width: min(100%, 560px); }
+  .boarding-plan, .boarding-profile {
+    display: block;
+    overflow: hidden;
+    aspect-ratio: 1260 / 1220;
+    -webkit-mask-image: linear-gradient(transparent, black 2.5% 97.5%, transparent);
+    mask-image: linear-gradient(transparent, black 2.5% 97.5%, transparent);
+  }
+  .boarding-profile { aspect-ratio: 1260 / 710; margin-block: 20px; }
+  .boarding-sheet img {
+    max-width: none;
+    width: calc(100% * 2560 / 1260);
+    transform: translateY(calc(-100% * 260 / 1620));
+  }
+  .boarding-profile img {
+    transform: translate(calc(-100% * 1300 / 2560), calc(-100% * 270 / 1620));
+  }
+}
 [data-open-product="p2"] .aircraft-card-visual img {
   object-fit: cover;
 }
