@@ -33,14 +33,15 @@
       fetchpriority="high"
     />
     <link rel="preload" as="font" type="font/woff" href="fonts/cormorant-latin.woff" crossorigin />
-    <link rel="stylesheet" href="style.css?v=wings3" />
-    <script src="app.js?v=wings3" defer></script>
+    <link rel="stylesheet" href="style.css?v=multi1" />
+    <script src="languages.js" defer></script>
+    <script src="app.js?v=multi1" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" id="site-header">
       <a class="wordmark" href="#home" aria-label="VALSHAMR home"
-        ><img src="valshamr.svg" alt="VALSHAMR" width="1120" height="220" /></a
+        ><img src="wings.svg" alt="VALSHAMR" width="880" height="502" /></a
       >
       <nav class="desktop-nav" aria-label="Main navigation">
         <a href="#p2">P2</a>
@@ -50,6 +51,7 @@
         <a href="#vision">Our vision</a>
       </nav>
       <div class="header-actions">
+        <select id="language" aria-label="Language / 語言 / 言語"><option value="en">English</option><option value="zh-Hant">繁體中文</option><option value="ja">日本語</option></select>
         <a class="header-contact" href="#partnerships">Partner with us</a>
         <button
           type="button"
@@ -511,7 +513,7 @@
         </div>
         <div class="vision-grid">
           <div class="vision-symbol" aria-hidden="true">
-            <span>55</span><i></i>
+            <img src="wings.svg" alt="" width="880" height="502">
           </div>
           <div class="vision-copy">
             <h2>Why we fly.</h2>
@@ -535,7 +537,7 @@
         <div class="partner-heading">
           <h2>Build with us.</h2>
           <p>
-            We’re building District 55 to bring design, engineering and manufacturing together. We welcome builders, operators and investors who share our vision.
+            We bring design, engineering and manufacturing together. We welcome builders, operators and investors who share our vision.
           </p>
         </div>
         <div class="partner-list">
@@ -576,11 +578,10 @@
     <footer class="site-footer section-pad">
       <div class="footer-top">
         <a class="wordmark" href="#home" aria-label="VALSHAMR home"
-          ><img src="valshamr.svg" alt="VALSHAMR" width="1120" height="220" /></a
+          ><img src="wings.svg" alt="VALSHAMR" width="880" height="502" /></a
         ><span class="footer-contact"
           ><span>40 WALL ST, NEW YORK, 10005</span
-          ><span class="footer-contact-dot" aria-hidden="true"> · </span
-          ><a href="mailto:hello@55.land">hello@55.land</a></span
+          ></span
         ><a href="#home" class="text-link light">Back to top</a>
       </div>
       <div class="footer-bottom">
@@ -722,8 +723,7 @@
           /></label>
         </div>
         <p class="form-note">
-          Your enquiry is sent to
-          <a href="mailto:hello@55.land">hello@55.land</a>.
+          Your message goes to the VALSHAMR team.
         </p>
         <button type="submit" class="button button-orange">
           Send enquiry
@@ -732,8 +732,7 @@
       <div id="enquiry-result" hidden>
         <p class="result-label">We could not send your enquiry.</p>
         <p class="result-subtitle">
-          Please copy the text below and email it to
-          <a href="mailto:hello@55.land">hello@55.land</a>.
+          Copy your message below and try again later.
         </p>
         <pre id="enquiry-summary"></pre>
         <div class="result-actions">
