@@ -2190,3 +2190,8 @@ img {
 }
 
 .wordmark { font-size: clamp(19px, 2.1vw, 28px); letter-spacing: -0.04em; }
+
+.wordmark img {display:block;width:clamp(152px,16vw,216px);height:auto}
+.footer-top .wordmark img {width:184px}
+@media(max-width:600px){.site-header .wordmark img{width:clamp(124px,39vw,164px)}}
+
