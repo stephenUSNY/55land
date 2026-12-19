@@ -940,18 +940,6 @@ const dictionary={
   "我們正探索以例行空中巡查協助人員檢視邊境牆，找出風暴造成的損壞與需要維修的區段。",
   "国境の壁に沿って定期的に巡回し、暴風雨による損傷や補修が必要な箇所の確認を支援する構想です。"
  ],
- "Long-duration flight": [
-  "長航時飛行",
-  "長時間飛行"
- ],
- "Internal flight tests show that one of our aircraft can fly continuously for five hours. We are developing automatic takeoff, return and landing for extended patrols.": [
-  "內部飛行測試顯示，我們有一款飛行器可連續飛行 5 小時。為支援長時間巡邏，我們正研發自動起飛、自主返航與自動降落功能。",
-  "社内の飛行試験で、当社の1機種が5時間連続で飛行できることを確認しました。長時間の巡回に向け、自動離陸・自律帰還・自動着陸の機能を開発しています。"
- ],
- "These applications are under development. Flight time varies with payload, weather and operating conditions.": [
-  "上述應用仍在開發中。實際航時視載重、天候與操作條件而異。",
-  "各用途への対応は開発中です。飛行時間は積載量、天候、運用条件により異なります。"
- ],
  "Published specifications are design targets unless noted otherwise. Images are concept renderings.": [
   "除另有註明外，性能數據均為設計目標。圖片為概念示意圖。",
   "特記のない性能値は設計目標です。画像はコンセプトイメージです。"
@@ -971,6 +959,18 @@ const dictionary={
  "After a call, an aircraft based nearby could help officers assess traffic around an incident, keep a vehicle of interest in view and relay its location and direction of travel to teams on the ground.": [
   "接獲通報後，飛行器可就近起飛，協助警方掌握現場周邊路況，持續觀察涉案車輛，並向地面警員通報車輛位置與行駛方向。",
   "通報を受けて最寄りの拠点から離陸し、現場周辺の交通状況を確認。対象車両を上空から継続して観察し、位置と進行方向を地上の警察官に伝える構想です。"
+ ],
+ "Flight capabilities": [
+  "現有飛行能力",
+  "現在の飛行機能"
+ ],
+ "We offer aircraft with automatic takeoff, autonomous return to home and automatic landing. In internal tests, one model demonstrated five hours of continuous flight.": [
+  "我們已有機型具備自動起飛、自主返航與自動降落功能。內部飛行測試顯示，其中一款機型可連續飛行 5 小時。",
+  "自動離陸・自律帰還・自動着陸に対応した機種があります。社内試験では、1機種で5時間の連続飛行を確認しています。"
+ ],
+ "The seven civil applications above are under development. Flight time varies with payload, weather and operating conditions.": [
+  "上述七項民用應用仍在開發中。實際航時依載重、天候及操作條件而異。",
+  "上記7分野への応用は開発段階です。飛行時間は積載量、天候、運用条件により異なります。"
  ]
 };
 const select=document.getElementById('language');
