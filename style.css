@@ -2255,3 +2255,14 @@ html:not(:lang(en)) #hero-title span:last-child{display:none}
 
 @media(min-width:901px) and (max-width:1199px){.civil-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:1200px){.civil-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.p2-heading #hero-title{margin-bottom:18px}
+.p2-heading .flight-motto{font-size:clamp(15px,1.28vw,21px);line-height:1.5;margin:0 0 26px;color:#faf7f0;text-shadow:0 1px 6px #000}
+.flight-band{background:#161718;color:#faf7f0;padding:36px var(--gutter);text-align:center;border-block:1px solid #ffffff20}
+.flight-band h2{font-weight:500;line-height:1.5;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#dcbf8c}
+.flight-band ul{display:flex;align-items:center;justify-content:center;list-style:none;margin:20px auto;padding:0;font-size:clamp(17px,1.7vw,28px)}
+.flight-band li{padding:0 2.4vw}
+.flight-band li+li{border-left:1px solid #a2865380}
+.flight-band p{margin:auto;font-size:14px;line-height:1.55;color:#c3c6c9;max-width:65ch}
+@media(max-width:800px){.flight-band ul{flex-direction:column;gap:11px}.flight-band li+li{border:none}.p2-heading .flight-motto{margin-bottom:8px}.p2-heading #hero-title{margin-bottom:10px}}
+@media(max-height:540px) and (min-aspect-ratio:3/2){.p2-heading .flight-motto{font-size:13px;line-height:1.3;margin-bottom:10px}}

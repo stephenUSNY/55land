@@ -971,6 +971,34 @@ const dictionary={
  "The seven civil applications above are under development. Flight time varies with payload, weather and operating conditions.": [
   "上述七項民用應用仍在開發中。實際航時依載重、天候及操作條件而異。",
   "上記7分野への応用は開発段階です。飛行時間は積載量、天候、運用条件により異なります。"
+ ],
+ "Born from the dream of flight.": [
+  "源於人類的飛行夢想，",
+  "空を飛ぶ夢から生まれ、"
+ ],
+ "Driven by the courage to protect.": [
+  "因守護世界的勇氣而前行。",
+  "守る勇気を力に、前へ。"
+ ],
+ "VALSHAMR / Selected aircraft": [
+  "瓦氏摩爾 / 部分機型",
+  "VALSHAMR / 一部機種の性能・機能"
+ ],
+ "5-Hour Endurance": [
+  "5 小時續航",
+  "5時間の連続飛行"
+ ],
+ "Automatic Takeoff & Landing": [
+  "自動起降",
+  "自動離着陸"
+ ],
+ "Autonomous Return": [
+  "自主返航",
+  "自律帰還"
+ ],
+ "Five hours of continuous flight was demonstrated by one model in internal testing. This figure is not a P2 specification.": [
+  "5 小時為單一機型的內部連續飛行測試結果，並非 P2 的性能數據。",
+  "5時間は社内試験で1機種が記録した連続飛行時間です。P2の性能値ではありません。"
  ]
 };
 const select=document.getElementById('language');
