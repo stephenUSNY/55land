@@ -948,10 +948,6 @@ const dictionary={
   "現有飛行能力",
   "現在の飛行機能"
  ],
- "The seven civil applications above are under development. Flight time varies with payload, weather and operating conditions.": [
-  "上述七項民用應用仍在開發中。實際航時依載重、天候及操作條件而異。",
-  "上記7分野への応用は開発段階です。飛行時間は積載量、天候、運用条件により異なります。"
- ],
  "Born from the dream of flight.": [
   "源於人類的飛行夢想，",
   "空を飛ぶ夢から生まれ、"
@@ -1015,6 +1011,50 @@ const dictionary={
  "Flagship · Hybrid-electric": [
   "旗艦機型 · 油電混合動力",
   "主力機 · ハイブリッド"
+ ],
+ "Freight, parcels and meals": [
+  "貨運、快遞與送餐",
+  "貨物・宅配便・フードデリバリー"
+ ],
+ "C5, C30 and S20 Shuttle can serve delivery routes and patrols along border walls. Choose the aircraft to suit the load, distance and landing site.": [
+  "C5、C30 與 S20 Shuttle 均可用於貨運、快遞、送餐及邊境牆沿線巡邏。選擇機型時，可根據載重、航程與起降場地來評估。",
+  "C5、C30、S20 Shuttleは、貨物輸送、宅配、食事の配達、国境の壁に沿った巡回に活用できます。荷物の重さや距離、離着陸場所に応じて機種を選びます。"
+ ],
+ "Regional freight": [
+  "區域貨運",
+  "広域貨物輸送"
+ ],
+ "C30 pairs hybrid-electric power with a dedicated cargo bay for moving supplies between distribution hubs and outlying towns.": [
+  "C30 以油電混合動力搭配專用貨艙，適合在物流中心與偏遠城鎮之間運送物資。",
+  "ハイブリッド機のC30は専用の貨物室を備え、物流拠点から離れた町へ物資を運ぶ用途に適しています。"
+ ],
+ "Express parcels": [
+  "包裹快遞",
+  "宅配便"
+ ],
+ "A repair shop needs one small part today. The all-electric C5 is designed to carry parcels directly from a local depot to a nearby delivery point.": [
+  "維修廠急需一枚零件。純電動 C5 可用於將小型包裹從當地配送站直送至附近的收件點。",
+  "修理工場で今日中に部品が必要になったとき。完全電動のC5は、地域の配送拠点から近くの受取場所まで小包を直接運ぶ設計です。"
+ ],
+ "Meal delivery": [
+  "餐飲外送",
+  "食事の配達"
+ ],
+ "For a lunch rush, S20 Shuttle could make short trips from a central kitchen to designated pickup points, returning to its charging station between flights.": [
+  "午餐尖峰時段，S20 Shuttle 可在中央廚房與指定取餐點之間短程往返，並在航班間隙返回專用充電站補充電力。",
+  "昼食のピーク時に、S20 Shuttleでセントラルキッチンと指定の受取場所を往復し、次の便までに専用ステーションで充電する運用を想定しています。"
+ ],
+ "Patrols, monitoring and rescue": [
+  "巡邏、監測與救援",
+  "巡回・監視・救助"
+ ],
+ "The examples illustrate potential uses. Flight time varies with payload, weather and operating conditions.": [
+  "以上為應用情境示例。實際航時依載重、天候及操作條件而異。",
+  "以上は想定する活用例です。飛行時間は積載量、天候、運用条件により異なります。"
+ ],
+ "Explore delivery and patrol uses": [
+  "查看配送與巡邏應用",
+  "配送・巡回の活用例を見る"
  ]
 };
 const select=document.getElementById('language');
