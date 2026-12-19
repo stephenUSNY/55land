@@ -25,10 +25,10 @@
     },
     p2: {
       label: "P2 / PERSONAL FLIGHT",
-      title: "Flight for two.",
-      copy: "P2 is a two-seat aircraft concept. The enclosed cabin sits between two pairs of wings, with a clear view ahead for both occupants.",
+      title: "A sky for two.",
+      copy: "The first time you see your hometown from above, you want to point it out to someone. P2 places two seats side by side beneath one panoramic canopy.",
       alt: "P2 in pearl white with a dark canopy and champagne gold detailing.",
-      image: "img/p2-pearl-studio.webp",
+      image: "img/p2-pearl-clean.webp",
       specsLabel: "Design overview",
       specs: [
         ["Seating", "Two, side by side"],
@@ -39,8 +39,8 @@
     },
     c5: {
       label: "C5 / LIGHT CARGO",
-      title: "A practical perspective.",
-      copy: "C5 is a compact unmanned aircraft for light cargo. Its high wing, lift propellers and clean silhouette express an ambition to connect more places through flight.",
+      title: "Across the river.",
+      copy: "C5 pairs a high wing with vertical lift propellers. Its target payload of 5 kg suits small consignments such as a replacement part for a remote pump.",
       alt: "C5 light cargo aircraft in a light studio.",
       image: "img/c5-campaign-studio.webp",
       specs: [
@@ -52,8 +52,8 @@
     },
     c30: {
       label: "C30 / CARGO TRANSPORT",
-      title: "A larger ambition.",
-      copy: "C30 extends the cargo family with a larger aircraft. Its dedicated cargo body, high wing and twin-boom silhouette take on a broader role in moving goods between places.",
+      title: "The longer route.",
+      copy: "C30 is designed around a dedicated cargo body and twin booms. Our goal is to connect regional supply hubs with communities hundreds of kilometers away.",
       alt: "C30 cargo aircraft with twin rotor booms and landing skids.",
       image: "img/c30-campaign-studio.webp",
       specs: [

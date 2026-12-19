@@ -2193,3 +2193,6 @@ img {
 .footer-top .wordmark img {width:184px}
 @media(max-width:600px){.site-header .wordmark img{width:clamp(124px,39vw,164px)}}
 
+
+.p2-heading #hero-title {font-size:clamp(2.5rem,min(6.1vw,11svh),9rem);line-height:1.02}
+@media(max-width:760px){.p2-heading #hero-title{font-size:min(12vw,9svh)}}
