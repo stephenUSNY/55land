@@ -2188,3 +2188,5 @@ img {
   .p2-tools { position: absolute; grid-row: auto; width: auto; margin: 0; bottom: 9px; }
   .p2-views button { width: 66px; }
 }
+
+.wordmark { font-size: clamp(19px, 2.1vw, 28px); letter-spacing: -0.04em; }

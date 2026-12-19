@@ -78,7 +78,7 @@
           image: "img/s20-campaign.webp",
         },
         charging: {
-          alt: "S20 Shuttle connected by a visible black cable to a 55.land ground charging station.",
+          alt: "S20 Shuttle connected by a visible black cable to a VALSHAMR ground charging station.",
           image: "img/s20-charging-campaign.webp",
         },
       },
@@ -217,7 +217,7 @@
       data.message,
     ];
     return (
-      "55.land\n\n" +
+      "VALSHAMR\n\n" +
       labels.map((label, i) => label + ": " + values[i]).join("\n\n")
     );
   }
