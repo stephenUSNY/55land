@@ -2286,8 +2286,8 @@ html:not(:lang(en)) #hero-title span:last-child{display:none}
   max-width: 1760px;
   height: auto;
   margin: auto;
-  mask-image: linear-gradient(180deg, transparent, black 14%, black 98%, transparent),
-    linear-gradient(90deg, transparent, black 6%, black 94%, transparent);
+  mask-image: linear-gradient(180deg, transparent, black 5%, black 97%, transparent),
+    linear-gradient(90deg, transparent, black 5%, black 95%, transparent);
   mask-composite: intersect;
 }
 .vision-copy {
