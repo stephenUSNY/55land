@@ -33,7 +33,7 @@
       fetchpriority="high"
     />
     <link rel="preload" as="font" type="font/woff" href="fonts/cormorant-latin.woff" crossorigin />
-    <link rel="stylesheet" href="style.css?v=multi1" />
+    <link rel="stylesheet" href="style.css?v=nav2" />
     <script src="languages.js" defer></script>
     <script src="app.js?v=multi1" defer></script>
   </head>
@@ -51,7 +51,7 @@
         <a href="#vision">Our vision</a>
       </nav>
       <div class="header-actions">
-        <select id="language" aria-label="Language / 語言 / 言語"><option value="en">English</option><option value="zh-Hant">繁體中文</option><option value="ja">日本語</option></select>
+        <div class="language-picker"><select id="language" aria-label="Language / 語言 / 言語"><option value="en">English</option><option value="zh-Hant">繁體中文</option><option value="ja">日本語</option></select><span aria-hidden="true" class="language-name"></span><svg aria-hidden="true" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" fill="none" stroke-width="1.4" stroke-linecap="round"/></svg></div>
         <a class="header-contact" href="#partnerships">Partner with us</a>
         <button
           type="button"
