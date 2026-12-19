@@ -124,10 +124,6 @@ const dictionary={
   "查看詳情",
   "詳細を見る"
  ],
- "C5 / Light cargo": [
-  "C5 / 輕型貨運",
-  "C5 / 小型貨物機"
- ],
  "Cargo": [
   "貨運",
   "貨物輸送"
@@ -247,10 +243,6 @@ const dictionary={
  "Discuss the collection": [
   "洽詢機型",
   "機種のご相談"
- ],
- "S20 Shuttle / Charging": [
-  "S20 Shuttle / 充電系統",
-  "S20 Shuttle / 充電"
  ],
  "Aircraft + ground charging": [
   "飛行器與地面充電系統",
@@ -844,10 +836,6 @@ const dictionary={
   "急需的小型零件，及時送達。",
   "急ぎの小さな荷物に。"
  ],
- "Regional freight over longer distances.": [
-  "連接相距數百公里的貨運據點。",
-  "離れた拠点を結ぶ広域輸送。"
- ],
  "Short routes with a dedicated charging station.": [
   "短程往返，搭配專用充電站。",
   "専用充電器を備えた短距離輸送。"
@@ -863,10 +851,6 @@ const dictionary={
  "C5 combines a high wing with four lift propellers. Its target payload is 5 kg, with a design range of about 130 km.": [
   "C5 採用上單翼與四具升力旋翼，設計目標為載重 5 公斤、航程約 130 公里。",
   "高翼と4基の揚力プロペラを備えるC5。設計目標は積載量5 kg、航続距離約130 kmです。"
- ],
- "We designed C30 for the journey from a regional depot to an outlying community. Its dedicated cargo bay is sized for a target load of 20 to 30 kg.": [
-  "從區域物流中心到偏遠聚落，C30 的專用貨艙以運載 20 至 30 公斤貨物為設計目標。",
-  "地域の物流拠点から遠く離れた集落へ。C30の専用貨物室は、20〜30 kgの積載を目標に設計しました。"
  ],
  "S20 Shuttle is designed for repeated trips between nearby sites. We designed the aircraft and its ground charger together, with a target range of 45 km per flight.": [
   "S20 Shuttle 為鄰近據點之間的定期往返而設計。機體與地面充電站同步開發，單次目標航程為 45 公里。",
@@ -964,10 +948,6 @@ const dictionary={
   "現有飛行能力",
   "現在の飛行機能"
  ],
- "We offer aircraft with automatic takeoff, autonomous return to home and automatic landing. In internal tests, one model demonstrated five hours of continuous flight.": [
-  "我們已有機型具備自動起飛、自主返航與自動降落功能。內部飛行測試顯示，其中一款機型可連續飛行 5 小時。",
-  "自動離陸・自律帰還・自動着陸に対応した機種があります。社内試験では、1機種で5時間の連続飛行を確認しています。"
- ],
  "The seven civil applications above are under development. Flight time varies with payload, weather and operating conditions.": [
   "上述七項民用應用仍在開發中。實際航時依載重、天候及操作條件而異。",
   "上記7分野への応用は開発段階です。飛行時間は積載量、天候、運用条件により異なります。"
@@ -980,14 +960,6 @@ const dictionary={
   "因守護世界的勇氣而前行。",
   "守る勇気を力に、前へ。"
  ],
- "VALSHAMR / Selected aircraft": [
-  "瓦氏摩爾 / 部分機型",
-  "VALSHAMR / 一部機種の性能・機能"
- ],
- "5-Hour Endurance": [
-  "5 小時續航",
-  "5時間の連続飛行"
- ],
  "Automatic Takeoff & Landing": [
   "自動起降",
   "自動離着陸"
@@ -996,9 +968,53 @@ const dictionary={
   "自主返航",
   "自律帰還"
  ],
- "Five hours of continuous flight was demonstrated by one model in internal testing. This figure is not a P2 specification.": [
-  "5 小時為單一機型的內部連續飛行測試結果，並非 P2 的性能數據。",
-  "5時間は社内試験で1機種が記録した連続飛行時間です。P2の性能値ではありません。"
+ "VALSHAMR / Cargo aircraft": [
+  "瓦氏摩爾 / 貨運機系列",
+  "VALSHAMR / 貨物機シリーズ"
+ ],
+ "C30 · Hybrid-electric": [
+  "C30 · 油電混合動力",
+  "C30 · ハイブリッド"
+ ],
+ "C5 and S20 Shuttle are all-electric. C30 combines fuel and electric power for longer routes.": [
+  "C5 與 S20 Shuttle 採用純電動力。C30 採用油電混合動力，為長程航線而設計。",
+  "C5とS20 Shuttleは完全電動です。長距離路線向けのC30は、燃料と電力を組み合わせたハイブリッド機です。"
+ ],
+ "C5 / All-electric light cargo": [
+  "C5 / 純電動輕型貨運",
+  "C5 / 完全電動の小型貨物機"
+ ],
+ "S20 Shuttle / All-electric": [
+  "S20 Shuttle / 純電動",
+  "S20 Shuttle / 完全電動"
+ ],
+ "C30 is our flagship cargo aircraft. Its hybrid-electric powertrain is designed for long routes between regional hubs. It supports automatic takeoff, autonomous return to home and automatic landing.": [
+  "C30 是瓦氏摩爾的旗艦貨運機，採用油電混合動力，為區域樞紐之間的長程航線而設計。具備自動起飛、自主返航與自動降落功能。",
+  "主力貨物機C30は、地域の拠点を結ぶ長距離路線向けに設計したハイブリッド機です。自動離陸、自律帰還、自動着陸に対応しています。"
+ ],
+ "Our cargo aircraft range includes automatic takeoff, autonomous return to home and automatic landing. In internal tests, one cargo model demonstrated five hours of continuous flight.": [
+  "貨運系列具備自動起飛、自主返航與自動降落等功能。內部測試中，一款貨運機曾連續飛行 5 小時。",
+  "貨物機シリーズには自動離陸・自律帰還・自動着陸に対応する機種があります。社内試験では貨物機の1機種で5時間の連続飛行を確認しました。"
+ ],
+ "Our flagship for long-range freight.": [
+  "長程貨運旗艦機型。",
+  "長距離輸送を担う主力機。"
+ ],
+ "Powertrain": [
+  "動力系統",
+  "動力方式"
+ ],
+ "All-electric": [
+  "純電動",
+  "完全電動"
+ ],
+ "Hybrid-electric": [
+  "油電混合動力",
+  "ハイブリッド"
+ ],
+ "Flagship · Hybrid-electric": [
+  "旗艦機型 · 油電混合動力",
+  "主力機 · ハイブリッド"
  ]
 };
 const select=document.getElementById('language');

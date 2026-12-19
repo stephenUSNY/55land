@@ -44,6 +44,7 @@
       alt: window.translateLabel("C5 light cargo aircraft in a light studio."),
       image: "img/c5-campaign-studio.webp",
       specs: [
+        [window.translateLabel("Powertrain"), window.translateLabel("All-electric")],
         [window.translateLabel("Payload"), "5 kg"],
         [window.translateLabel("Range"), window.translateLabel("about 130 km")],
         [window.translateLabel("Cruise speed"), window.translateLabel("about 80 km/h")],
@@ -53,10 +54,11 @@
     c30: {
       label: window.translateLabel("C30 / CARGO TRANSPORT"),
       title: window.translateLabel("The longer route."),
-      copy: window.translateLabel("We designed C30 for the journey from a regional depot to an outlying community. Its dedicated cargo bay is sized for a target load of 20 to 30 kg."),
+      copy: window.translateLabel("C30 is our flagship cargo aircraft. Its hybrid-electric powertrain is designed for long routes between regional hubs. It supports automatic takeoff, autonomous return to home and automatic landing."),
       alt: window.translateLabel("C30 cargo aircraft with twin rotor booms and landing skids."),
       image: "img/c30-campaign-studio.webp",
       specs: [
+        [window.translateLabel("Powertrain"), window.translateLabel("Hybrid-electric")],
         [window.translateLabel("Payload"), window.translateLabel("20 to 30 kg")],
         [window.translateLabel("Range"), window.translateLabel("more than 400 km")],
         [window.translateLabel("Cruise speed"), window.translateLabel("about 100 km/h")],
@@ -67,6 +69,7 @@
       title: window.translateLabel("Closer, by air."),
       copy: window.translateLabel("S20 Shuttle is designed for repeated trips between nearby sites. We designed the aircraft and its ground charger together, with a target range of 45 km per flight."),
       specs: [
+        [window.translateLabel("Powertrain"), window.translateLabel("All-electric")],
         [window.translateLabel("Payload"), "20 kg"],
         [window.translateLabel("Range"), window.translateLabel("about 45 km per flight")],
         [window.translateLabel("Cruise speed"), window.translateLabel("about 115 km/h")],
