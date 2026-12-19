@@ -2252,4 +2252,6 @@ html:not(:lang(en)) #hero-title span:last-child{display:none}
 .civil-note{font-size:14px;color:#abb0b4;line-height:1.6}
 @media(max-width:900px){.civil-grid{grid-template-columns:1fr}}
 
-.civil-grid article:last-child{grid-column:1/-1;border-top:1px solid #ffffff35;padding-top:24px}.civil-grid article:last-child p{max-width:72ch}
+
+@media(min-width:901px) and (max-width:1199px){.civil-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1200px){.civil-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}

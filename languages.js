@@ -963,6 +963,14 @@ const dictionary={
  "Aerial surveys could help farmers check fences and field edges for signs of wild boar or other wildlife, so they know where to repair gaps and protect crops.": [
   "從空中巡查圍欄與田埂，協助農場主人發現野豬等野生動物入侵的跡象，及早找出圍欄缺口並修補，減少農作物損失。",
   "農場の柵や畑の周囲を上空から点検し、イノシシなどが侵入した痕跡を探します。柵の破損箇所を早めに見つけ、農作物の被害を抑えるのが狙いです。"
+ ],
+ "Traffic patrol and police support": [
+  "交通巡邏與警務支援",
+  "交通巡回と警察活動の支援"
+ ],
+ "After a call, an aircraft based nearby could help officers assess traffic around an incident, keep a vehicle of interest in view and relay its location and direction of travel to teams on the ground.": [
+  "接獲通報後，飛行器可就近起飛，協助警方掌握現場周邊路況，持續觀察涉案車輛，並向地面警員通報車輛位置與行駛方向。",
+  "通報を受けて最寄りの拠点から離陸し、現場周辺の交通状況を確認。対象車両を上空から継続して観察し、位置と進行方向を地上の警察官に伝える構想です。"
  ]
 };
 const select=document.getElementById('language');
