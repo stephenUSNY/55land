@@ -2274,3 +2274,37 @@ html:not(:lang(en)) #hero-title span:last-child{display:none}
 .delivery article span{display:block;color:#e0bf87;margin-bottom:14px}
 .mission-use .delivery{margin-bottom:60px}
 @media(min-width:901px){.mission-use .delivery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Freyja — keep the whole feather cloak visible at every width. */
+.vision-portrait {
+  margin: clamp(20px, 3vw, 46px) calc(-1 * var(--gutter)) 0;
+  background: #151719;
+}
+.vision-portrait img {
+  display: block;
+  width: 100%;
+  max-width: 1760px;
+  height: auto;
+  margin: auto;
+  mask-image: linear-gradient(180deg, transparent, black 14%, black 98%, transparent),
+    linear-gradient(90deg, transparent, black 6%, black 94%, transparent);
+  mask-composite: intersect;
+}
+.vision-copy {
+  max-width: 1140px;
+  margin: clamp(24px, 3.4vw, 60px) auto 0;
+}
+.vision-copy h2 { text-align: center; }
+.vision-story {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: min(6vw, 88px);
+  margin-top: clamp(24px, 3vw, 44px);
+  color: #abb0b4;
+  font-size: 16px;
+  line-height: 1.8;
+}
+.vision-story p + p { margin-top: 1.25em; }
+@media (max-width: 800px) {
+  .vision-story { grid-template-columns: 1fr; gap: 1.25em; }
+}
