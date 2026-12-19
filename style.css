@@ -2229,3 +2229,18 @@ html:not(:lang(en)) #hero-title span:last-child{display:none}
 @media(max-width:1200px){.desktop-nav{margin:0;gap:20px}.site-header{gap:16px}.site-header .header-actions{gap:18px}}
 @media(max-width:1050px){.site-header .header-contact{display:none}.desktop-nav{gap:14px}.desktop-nav a{white-space:nowrap;font-size:13px}}
 @media(max-width:800px){.site-header .header-actions{gap:12px}.site-header .language-picker{font-size:13px}}
+
+/* Keep the partnerships link reachable at intermediate widths. */
+@media (min-width:801px) and (max-width:1050px){
+ .site-header .desktop-nav{display:none}
+ .site-header .menu-toggle{display:block}
+}
+@media (max-width:800px), (max-aspect-ratio:11/10) {
+ html:lang(en) .p2-heading #hero-title br{display:block}
+ html:lang(en) .p2-heading #hero-title{font-size:min(12vw,9svh)}
+}
+@media (max-height:540px) and (min-aspect-ratio:3/2){
+ .site-header .wordmark img{width:76px}
+ html:lang(en) .p2-heading #hero-title{font-size:min(6.1vw,10svh)}
+ .mobile-menu{max-height:100vh;overflow:auto;padding-top:62px}
+}
