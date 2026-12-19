@@ -290,9 +290,9 @@ h3 {
 }
 .p1-stage > img {
   width: 100%;
-  height: clamp(450px, 55vw, 820px);
-  object-fit: cover;
-  object-position: 55% center;
+  height: auto;
+  aspect-ratio: 1672 / 941;
+  object-fit: contain;
 }
 .p1-stage-word {
   position: absolute;
@@ -1102,6 +1102,9 @@ select {
   }
 }
 @media (max-width: 800px) {
+  .p1-stage { padding-bottom: 62px; }
+  .p1-stage .detail-button, .p1-stage .stage-caption { bottom: 14px; }
+  .p1-stage-word { display: none; }
   .site-header {
     height: 76px;
   }
@@ -1132,14 +1135,6 @@ select {
   }
   .section-heading-copy .text-link {
     margin-top: 17px;
-  }
-  .p1-stage > img {
-    height: 480px;
-    object-position: 65% center;
-  }
-  .p1-stage-word {
-    font-size: 22vw;
-    top: 6%;
   }
   .stage-caption {
     bottom: 24px;
@@ -1291,7 +1286,10 @@ select {
     font-size: 50px;
   }
   .p1-stage > img {
-    height: 350px;
+    height: auto;
+    aspect-ratio: 1.42;
+    object-fit: cover;
+    object-position: 91% center;
   }
   .stage-caption {
     left: 24px;

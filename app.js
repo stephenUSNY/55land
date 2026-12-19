@@ -15,7 +15,7 @@
       title: "One seat. Open sky.",
       copy: "An open cockpit, a sculpted wing and a distinctive four-fan design. P1 makes flight an intensely personal experience.",
       alt: "P1 Solo in a dark studio.",
-      image: "img/p1-campaign-v2.webp?v=val1",
+      image: "img/p1-campaign-v2-studio.webp",
       specs: [
         ["Seats", "1"],
         ["Range", "about 100 km"],
@@ -28,7 +28,7 @@
       title: "Flight for two.",
       copy: "P2 is a two-seat aircraft concept. The enclosed cabin sits between two pairs of wings, with a clear view ahead for both occupants.",
       alt: "P2 in pearl white with a dark canopy and champagne gold detailing.",
-      image: "img/p2-pearl.webp?v=val1",
+      image: "img/p2-pearl-studio.webp",
       specsLabel: "Design overview",
       specs: [
         ["Seating", "Two, side by side"],
@@ -42,7 +42,7 @@
       title: "A practical perspective.",
       copy: "C5 is a compact unmanned aircraft for light cargo. Its high wing, lift propellers and clean silhouette express an ambition to connect more places through flight.",
       alt: "C5 light cargo aircraft in a light studio.",
-      image: "img/c5-campaign.webp?v=val1",
+      image: "img/c5-campaign-studio.webp",
       specs: [
         ["Payload", "5 kg"],
         ["Range", "about 130 km"],
@@ -55,7 +55,7 @@
       title: "A larger ambition.",
       copy: "C30 extends the cargo family with a larger aircraft. Its dedicated cargo body, high wing and twin-boom silhouette take on a broader role in moving goods between places.",
       alt: "C30 cargo aircraft with twin rotor booms and landing skids.",
-      image: "img/c30-campaign.webp?v=val1",
+      image: "img/c30-campaign-studio.webp",
       specs: [
         ["Payload", "20 to 30 kg"],
         ["Range", "more than 400 km"],
@@ -75,11 +75,11 @@
       views: {
         aircraft: {
           alt: "S20 Shuttle tail-sitter cargo aircraft standing upright on orange tail fins.",
-          image: "img/s20-campaign.webp?v=val1",
+          image: "img/s20-campaign-studio.webp",
         },
         charging: {
           alt: "S20 Shuttle connected by a visible black cable to a VALSHAMR ground charging station.",
-          image: "img/s20-charging-campaign.webp?v=val1",
+          image: "img/s20-charging-campaign-studio.webp",
         },
       },
     },
