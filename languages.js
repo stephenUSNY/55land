@@ -344,10 +344,8 @@ const dictionary={
   "我們為何飛翔？",
   "私たちはなぜ飛ぶのか"
  ],
- "In Norse myth, the goddess Freyja owned a cloak of falcon feathers. When asked to lend it, she said she would, even if it were made of gold. That gift of flight inspired our name, VALSHAMR.": [
-  "北歐神話裡，女神芙蕾雅有一件以獵鷹羽毛織成的羽衣。有人向她借羽衣，她說，即使它由黃金織成，她也願意借出。瓦氏摩爾（VALSHAMR）之名，便源自這份讓人得以飛翔的贈禮。",
-  "北欧神話の女神フレイヤは、ハヤブサの羽衣を持っていました。貸してほしいと頼まれたとき、たとえ黄金でできていても貸しましょう、と答えます。空を飛ぶ力を人に託すこの物語から、VALSHAMRという名が生まれました。"
- ],
+ "In Viking Age Scandinavia, people knew Freyja as a goddess of love and war. A poem preserved in the Poetic Edda tells of a day when Thor’s hammer vanished. To search for it, the gods needed wings.": ["維京時代的北歐人敬奉芙蕾雅，這位女神既與愛情相連，也與戰爭相繫。《詩體埃達》裡有一首詩，講述雷神索爾的神鎚失竊。為了找回它，眾神需要一雙翅膀。","ヴァイキング時代の北欧で、人々は愛と戦いにゆかりのある女神フレイヤを敬っていました。『古エッダ』の一編に、雷神トールの槌が盗まれた日の物語があります。槌を探すため、神々には翼が必要でした。"],
+ "Thor asked Freyja to lend her feather cloak. Even if it were woven from gold, she replied, she would gladly lend it. With a rush of feathers, Loki took flight. VALSHAMR takes its name from that cloak. What stays with us is Freyja’s choice to let someone else fly.": ["索爾向芙蕾雅借羽衣。她說，縱使這件羽衣是黃金織成的，她也樂意借出。羽翼振響，洛基騰空而起。瓦氏摩爾（VALSHAMR）之名源自這件羽衣。今天，依然打動我們的，是女神願將飛翔的力量交到別人手中。","トールが羽衣を貸してほしいと頼むと、フレイヤは、たとえ黄金で織られていても喜んで貸しましょうと答えました。羽音を響かせ、ロキが飛び立ちます。VALSHAMRの名は、この羽衣に由来します。今も私たちの心に残るのは、誰かに飛ぶ力を託した女神の優しさです。"],
  "For centuries, we looked up at birds and dreamed of having wings. Now that we can fly, we face a harder question. Who will we fly for?": [
   "千百年來，人類仰望飛鳥，夢想有朝一日也能擁有雙翼。如今，我們已能飛翔，卻面對更難的一問。我們，願為誰而飛？",
   "人は幾世代にもわたり、鳥を見上げては翼を夢見てきました。飛べるようになった今、もっと難しい問いが残ります。私たちは、誰のために飛ぶのか。"
