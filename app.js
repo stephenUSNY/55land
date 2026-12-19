@@ -13,7 +13,7 @@
     p1: {
       label: window.translateLabel("P1 SOLO / PERSONAL FLIGHT"),
       title: window.translateLabel("One seat. Open sky."),
-      copy: window.translateLabel("An open cockpit, a sculpted wing and a distinctive four-fan design. P1 makes flight an intensely personal experience."),
+      copy: window.translateLabel("P1 Solo pairs an open cockpit with four ducted lift fans. The design targets about 40 minutes in the air for a single pilot."),
       alt: window.translateLabel("P1 Solo in a dark studio."),
       image: "img/p1-campaign-v2-studio.webp",
       specs: [
@@ -40,7 +40,7 @@
     c5: {
       label: window.translateLabel("C5 / LIGHT CARGO"),
       title: window.translateLabel("Across the river."),
-      copy: window.translateLabel("C5 pairs a high wing with vertical lift propellers. Its target payload of 5 kg suits small consignments such as a replacement part for a remote pump."),
+      copy: window.translateLabel("C5 combines a high wing with four lift propellers. Its target payload is 5 kg, with a design range of about 130 km."),
       alt: window.translateLabel("C5 light cargo aircraft in a light studio."),
       image: "img/c5-campaign-studio.webp",
       specs: [
@@ -53,7 +53,7 @@
     c30: {
       label: window.translateLabel("C30 / CARGO TRANSPORT"),
       title: window.translateLabel("The longer route."),
-      copy: window.translateLabel("C30 is designed around a dedicated cargo body and twin booms. Our goal is to connect regional supply hubs with communities hundreds of kilometers away."),
+      copy: window.translateLabel("We designed C30 for the journey from a regional depot to an outlying community. Its dedicated cargo bay is sized for a target load of 20 to 30 kg."),
       alt: window.translateLabel("C30 cargo aircraft with twin rotor booms and landing skids."),
       image: "img/c30-campaign-studio.webp",
       specs: [
@@ -65,7 +65,7 @@
     s20: {
       label: window.translateLabel("S20 SHUTTLE / SHORT-HOP CARGO"),
       title: window.translateLabel("Closer, by air."),
-      copy: window.translateLabel("S20 Shuttle is made for short-hop cargo, with aircraft and ground charging designed together. It stands upright and connects to a dedicated charging station between flights."),
+      copy: window.translateLabel("S20 Shuttle is designed for repeated trips between nearby sites. We designed the aircraft and its ground charger together, with a target range of 45 km per flight."),
       specs: [
         [window.translateLabel("Payload"), "20 kg"],
         [window.translateLabel("Range"), window.translateLabel("about 45 km per flight")],

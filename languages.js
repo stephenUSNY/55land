@@ -56,10 +56,6 @@ const dictionary={
   "全景座艙",
   "パノラマキャビン"
  ],
- "Both seats face forward beneath a single curved canopy. A fine line of champagne gold traces the edge of the glass.": [
-  "兩張座椅並排朝前，共享一道弧形座艙罩。香檳金細線沿著玻璃邊緣勾勒出輪廓。",
-  "前向きの2席を一枚の曲面キャノピーが包み、ガラスの縁をシャンパンゴールドの細いラインが彩ります。"
- ],
  "Explore cabin access": [
   "查看登機方式",
   "搭乗方法を見る"
@@ -116,10 +112,6 @@ const dictionary={
   "的天空",
   "空へ"
  ],
- "Before we knew how to fly, we imagined how it would feel. P1 Solo puts one pilot in an open cockpit, with the wind on their face.": [
-  "早在學會飛翔以前，我們就曾想像迎風而飛的感覺。坐進 P1 Solo 的開放式單人座艙，讓風拂過臉龐。",
-  "空を飛べるようになるずっと前から、人はその感覚を思い描いてきました。P1 Soloの開放式コックピットで、頬に風を感じる瞬間を。"
- ],
  "Take a closer look": [
   "深入了解",
   "詳しく見る"
@@ -131,30 +123,6 @@ const dictionary={
  "View details": [
   "查看詳情",
   "詳細を見る"
- ],
- "A personal perspective.": [
-  "獨享視野",
-  "ひとり占めの眺め"
- ],
- "A single seat, with the pilot at the center of the experience.": [
-  "單座設計，讓飛行員坐在視野的中心。",
-  "操縦者を中心に設計した単座機です。"
- ],
- "An open connection.": [
-  "迎風飛行",
-  "風を感じる"
- ],
- "An open cockpit that brings flight closer to the senses.": [
-  "開放式座艙，讓每一次迎風轉向都更鮮明。",
-  "開放式の操縦席から空気の動きを肌で感じられます。"
- ],
- "A distinctive form.": [
-  "獨特輪廓",
-  "独自のシルエット"
- ],
- "Ducted fans and a sculpted wing give it a shape of its own.": [
-  "涵道風扇與流線機翼，勾勒出獨特的機身輪廓。",
-  "ダクテッドファンと立体的な翼が、独特の輪郭を描きます。"
  ],
  "C5 / Light cargo": [
   "C5 / 輕型貨運",
@@ -171,10 +139,6 @@ const dictionary={
  "ends.": [
   "還有天空",
   "その先へ"
- ],
- "A washed-out bridge can turn a short trip into a day’s journey. We designed C5 to carry small, urgent loads across gaps like these.": [
-  "一座橋被洪水沖毀，幾分鐘的路便可能要繞上一整天。我們設計 C5，讓輕小而急需的物資能飛越斷橋。",
-  "橋が流されると、わずかな距離を行くのに丸一日かかることがあります。そんなとき、小さな急ぎの荷物を対岸へ届けるためにC5を設計しました。"
  ],
  "Unmanned": [
   "無人駕駛",
@@ -203,10 +167,6 @@ const dictionary={
  "to fly.": [
   "的方式",
   "5つのかたち"
- ],
- "Some flights begin with a longing to see the world from above. Others begin with someone waiting on the far side of a river.": [
-  "有些飛行，始於俯瞰世界的渴望。有些飛行，只因河的對岸，有人在等。",
-  "世界を上空から眺めたい。その憧れから始まる飛行があります。川の向こうで誰かが待っている。そこから始まる飛行もあります。"
  ],
  "Personal flight": [
   "個人飛行",
@@ -264,10 +224,6 @@ const dictionary={
   "包裹",
   "小口配送"
  ],
- "Compact in form. Practical in purpose.": [
-  "小巧機身，靈活運送。",
-  "小さな機体で小口の荷物を運びます。"
- ],
  "Freight": [
   "貨物",
   "貨物"
@@ -276,10 +232,6 @@ const dictionary={
   "貨物運輸",
   "貨物輸送"
  ],
- "Heavier loads over longer routes.": [
-  "載得更重，飛得更遠。",
-  "より重い荷物を、より遠くへ。"
- ],
  "Short hops": [
   "短程",
   "短距離"
@@ -287,10 +239,6 @@ const dictionary={
  "Short-hop cargo": [
   "短程貨運",
   "短距離輸送"
- ],
- "Aircraft and ground charging, designed together.": [
-  "飛行器與地面充電站一體設計。",
-  "機体と地上充電設備を一体で設計。"
  ],
  "Tell us which aircraft fits your work.": [
   "哪款機型適合你的任務？",
@@ -320,10 +268,6 @@ const dictionary={
   "做好準備",
   "備える"
  ],
- "S20 lands upright and connects to its own charging station. We designed the two together for routes flown again and again.": [
-  "S20 直立降落後，可接上專用充電站。為了讓同一條航線能反覆往返，我們從一開始就將兩者一同設計。",
-  "S20は直立した姿勢で着陸し、専用の充電ステーションに接続します。同じ航路を何度も往復するために、両者を一緒に設計しました。"
- ],
  "Explore the S20": [
   "探索 S20",
   "S20を見る"
@@ -344,27 +288,17 @@ const dictionary={
   "我們為何飛翔？",
   "私たちはなぜ飛ぶのか"
  ],
- "In Viking Age Scandinavia, people knew Freyja as a goddess of love and war. A poem preserved in the Poetic Edda tells of a day when Thor’s hammer vanished. To search for it, the gods needed wings.": ["維京時代的北歐人敬奉芙蕾雅，這位女神既與愛情相連，也與戰爭相繫。《詩體埃達》裡有一首詩，講述雷神索爾的神鎚失竊。為了找回它，眾神需要一雙翅膀。","ヴァイキング時代の北欧で、人々は愛と戦いにゆかりのある女神フレイヤを敬っていました。『古エッダ』の一編に、雷神トールの槌が盗まれた日の物語があります。槌を探すため、神々には翼が必要でした。"],
- "Thor asked Freyja to lend her feather cloak. Even if it were woven from gold, she replied, she would gladly lend it. With a rush of feathers, Loki took flight. VALSHAMR takes its name from that cloak. What stays with us is Freyja’s choice to let someone else fly.": ["索爾向芙蕾雅借羽衣。她說，縱使這件羽衣是黃金織成的，她也樂意借出。羽翼振響，洛基騰空而起。瓦氏摩爾（VALSHAMR）之名源自這件羽衣。今天，依然打動我們的，是女神願將飛翔的力量交到別人手中。","トールが羽衣を貸してほしいと頼むと、フレイヤは、たとえ黄金で織られていても喜んで貸しましょうと答えました。羽音を響かせ、ロキが飛び立ちます。VALSHAMRの名は、この羽衣に由来します。今も私たちの心に残るのは、誰かに飛ぶ力を託した女神の優しさです。"],
- "For centuries, we looked up at birds and dreamed of having wings. Now that we can fly, we face a harder question. Who will we fly for?": [
-  "千百年來，人類仰望飛鳥，夢想有朝一日也能擁有雙翼。如今，我們已能飛翔，卻面對更難的一問。我們，願為誰而飛？",
-  "人は幾世代にもわたり、鳥を見上げては翼を夢見てきました。飛べるようになった今、もっと難しい問いが残ります。私たちは、誰のために飛ぶのか。"
+ "In Viking Age Scandinavia, people knew Freyja as a goddess of love and war. A poem preserved in the Poetic Edda tells of a day when Thor’s hammer vanished. To search for it, the gods needed wings.": [
+  "維京時代的北歐人敬奉芙蕾雅，這位女神既與愛情相連，也與戰爭相繫。《詩體埃達》裡有一首詩，講述雷神索爾的神鎚失竊。為了找回它，眾神需要一雙翅膀。",
+  "ヴァイキング時代の北欧で、人々は愛と戦いにゆかりのある女神フレイヤを敬っていました。『古エッダ』の一編に、雷神トールの槌が盗まれた日の物語があります。槌を探すため、神々には翼が必要でした。"
  ],
- "Imagine a village cut off by floodwater. On one bank, a child needs medicine. On the other, someone has it. Between them lies a stretch of open sky.": [
-  "想像一座被洪水圍困的村莊。河的這一岸，有個孩子急需用藥。另一岸，有人手裡正握著那份藥。兩岸之間，還有一片相連的天空。",
-  "洪水で孤立した村を想像してください。川のこちら側では、子どもが薬を待っています。対岸には、その薬を手にした人がいます。両岸をつなぐ空は、今も開けています。"
- ],
- "We dream of a world where those with the power to fly choose to protect the vulnerable, stand for justice and defeat evil. That is what the wings of a goddess mean to us.": [
-  "我們夢想，有一天，擁有飛翔之力的人都願意守護弱小，挺身捍衛正義，戰勝邪惡。這就是女神的羽翼對我們的意義。",
-  "飛ぶ力を手にした人が、弱い立場にある人を守り、正義を貫き、悪に打ち勝つ。私たちが女神の翼に託すのは、そんな世界への願いです。"
+ "Thor asked Freyja to lend her feather cloak. Even if it were woven from gold, she replied, she would gladly lend it. With a rush of feathers, Loki took flight. VALSHAMR takes its name from that cloak. What stays with us is Freyja’s choice to let someone else fly.": [
+  "索爾向芙蕾雅借羽衣。她說，縱使這件羽衣是黃金織成的，她也樂意借出。羽翼振響，洛基騰空而起。瓦氏摩爾（VALSHAMR）之名源自這件羽衣。今天，依然打動我們的，是女神願將飛翔的力量交到別人手中。",
+  "トールが羽衣を貸してほしいと頼むと、フレイヤは、たとえ黄金で織られていても喜んで貸しましょうと答えました。羽音を響かせ、ロキが飛び立ちます。VALSHAMRの名は、この羽衣に由来します。今も私たちの心に残るのは、誰かに飛ぶ力を託した女神の優しさです。"
  ],
  "Imagined in New York. Open to the world.": [
   "源自紐約，面向世界。",
   "ニューヨークから世界へ。"
- ],
- "Build the next chapter with us": [
-  "攜手開創未來",
-  "次の一歩をともに"
  ],
  "Build with us.": [
   "與我們同行",
@@ -425,10 +359,6 @@ const dictionary={
  "© 2026 VALSHAMR Strategic Laboratories": [
   "© 2026 瓦氏摩爾 VALSHAMR Strategic Laboratories",
   "© 2026 VALSHAMR Strategic Laboratories"
- ],
- "Performance figures are design targets. Images are concept renderings.": [
-  "性能數據為設計目標，圖片為概念示意圖。",
-  "性能値は設計目標です。画像はコンセプトイメージです。"
  ],
  "Aircraft": [
   "飛行器",
@@ -670,10 +600,6 @@ const dictionary={
   "一人一座，天空無垠",
   "ひとり、空へ"
  ],
- "An open cockpit, a sculpted wing and a distinctive four-fan design. P1 makes flight an intensely personal experience.": [
-  "開放式座艙、流線機翼與四具風扇，讓你親身感受飛行。",
-  "開放式の操縦席、立体的な翼、4基のファン。空を肌で感じるための設計です。"
- ],
  "P1 Solo in a dark studio.": [
   "暗色展廳中的 P1 Solo",
   "暗いスタジオのP1 Solo"
@@ -758,10 +684,6 @@ const dictionary={
   "飛越河流",
   "対岸へ"
  ],
- "C5 pairs a high wing with vertical lift propellers. Its target payload of 5 kg suits small consignments such as a replacement part for a remote pump.": [
-  "C5 採用上單翼與垂直升力旋翼，目標載重 5 公斤，適合運送偏遠地區急需的水泵零件等小型物資。",
-  "高翼と垂直揚力用プロペラを備えたC5は、積載量5 kgを目標とし、遠隔地のポンプの交換部品などを運ぶ設計です。"
- ],
  "C5 light cargo aircraft in a light studio.": [
   "明亮展廳中的 C5",
   "明るいスタジオのC5"
@@ -794,10 +716,6 @@ const dictionary={
   "飛得更遠",
   "さらに遠くへ"
  ],
- "C30 is designed around a dedicated cargo body and twin booms. Our goal is to connect regional supply hubs with communities hundreds of kilometers away.": [
-  "C30 採用專用貨艙與雙尾樑設計，目標是連接區域物流中心與數百公里外的社區。",
-  "専用貨物室とツインブームを備えたC30で、物流拠点と数百キロ先の地域を結ぶことを目指しています。"
- ],
  "C30 cargo aircraft with twin rotor booms and landing skids.": [
   "配有雙尾樑和滑橇的 C30",
   "ツインブームとスキッドを備えたC30"
@@ -821,10 +739,6 @@ const dictionary={
  "Closer, by air.": [
   "飛行，拉近距離",
   "空から、もっと近くへ"
- ],
- "S20 Shuttle is made for short-hop cargo, with aircraft and ground charging designed together. It stands upright and connects to a dedicated charging station between flights.": [
-  "S20 為短程貨運而設計，每趟飛行之間機身直立，接上專用地面充電站。",
-  "短距離輸送用のS20は、次の便までの間、直立した状態で専用の地上設備に接続して充電します。"
  ],
  "about 45 km per flight": [
   "每趟約 45 公里",
@@ -874,10 +788,6 @@ const dictionary={
   "關閉選單",
   "メニューを閉じる"
  ],
- "We bring design, engineering and manufacturing together. We welcome builders, operators and investors who share our vision.": [
-  "我們結合設計、工程與製造，邀請理念相同的製造商、營運夥伴與投資人同行。",
-  "設計、技術、製造を結び、志を同じくするメーカー、運航事業者、投資家の皆さまと歩みます。"
- ],
  "Your message goes to the VALSHAMR team.": [
   "訊息將送至瓦氏摩爾團隊。",
   "VALSHAMRの担当者に届きます。"
@@ -889,6 +799,170 @@ const dictionary={
  "Copied.": [
   "已複製。",
   "コピーしました。"
+ ],
+ "At VALSHAMR, we believe the power of flight carries a duty to protect the vulnerable, stand up for justice and help good triumph over evil. That is what the wings of a goddess mean to us.": [
+  "在瓦氏摩爾，我們相信，擁有飛翔的力量，就有義務守護弱小、伸張正義，讓善良戰勝邪惡。這就是女神的羽翼對我們的意義。",
+  "空を飛ぶ力を手にした私たちには、弱い立場の人を守り、正義のために声を上げ、善が悪に打ち勝つよう力を尽くす務めがあります。それが、私たちが女神の翼に込めた思いです。"
+ ],
+ "Under one curved canopy, pilot and passenger share the view ahead. A fine band of champagne gold follows the edge of the glass.": [
+  "一道弧形座艙罩下，駕駛與乘客並肩望向前方。香檳金細線沿著玻璃邊緣勾勒出座艙的輪廓。",
+  "一枚の曲面キャノピーの下、操縦者と隣の人の目に同じ景色が広がります。ガラスの縁には、シャンパンゴールドの細いラインをあしらいました。"
+ ],
+ "What does the sky feel like? P1 Solo begins with that question and a single seat open to the wind.": [
+  "天空是什麼感覺？P1 Solo 的設計，從這個問題和一張迎風的座椅開始。",
+  "空を飛ぶと、どんな風を感じるだろう。P1 Soloの出発点は、その問いと、風を受けるひとつの座席です。"
+ ],
+ "One seat.": [
+  "單座設計",
+  "ひとつの座席"
+ ],
+ "The cockpit is laid out around a single pilot.": [
+  "整座駕駛艙圍繞一名飛行員配置。",
+  "ひとりの操縦者を中心に機器を配置しました。"
+ ],
+ "Open to the wind.": [
+  "迎風而飛",
+  "風を感じる"
+ ],
+ "With no canopy overhead, the pilot can feel the air change with each turn.": [
+  "頭頂沒有座艙罩，每一次轉彎，都能感受氣流的變化。",
+  "頭上を覆うキャノピーがなく、旋回のたびに風の変化が伝わります。"
+ ],
+ "Four lift fans.": [
+  "四具升力風扇",
+  "4基の揚力ファン"
+ ],
+ "The wing curves around four ducted fans.": [
+  "機翼沿著四具涵道風扇的外緣延展。",
+  "4基のダクテッドファンを包むように翼が弧を描きます。"
+ ],
+ "A pump fails on a remote farm. The part that could get it running again fits in one hand. C5 is designed for deliveries like this.": [
+  "偏遠農場的水泵停了。能讓它重新運轉的零件，一隻手就握得住。C5 為這樣的運送需求而設計。",
+  "山あいの農場でポンプが止まった。動かすのに必要なのは、手のひらに収まる部品ひとつ。C5は、そんな荷物を届けるために設計しました。"
+ ],
+ "Small parts, urgent deliveries.": [
+  "急需的小型零件，及時送達。",
+  "急ぎの小さな荷物に。"
+ ],
+ "Regional freight over longer distances.": [
+  "連接相距數百公里的貨運據點。",
+  "離れた拠点を結ぶ広域輸送。"
+ ],
+ "Short routes with a dedicated charging station.": [
+  "短程往返，搭配專用充電站。",
+  "専用充電器を備えた短距離輸送。"
+ ],
+ "On a short route, the time on the ground matters. S20 is designed to land upright and connect to a dedicated charging station between trips.": [
+  "航程越短，地面停留的時間越關鍵。S20 採直立降落設計，兩趟飛行之間可接上專用充電站。",
+  "短い航路では、地上での時間が大切です。S20は直立した姿勢で着陸し、次の便まで専用ステーションで充電する設計です。"
+ ],
+ "P1 Solo pairs an open cockpit with four ducted lift fans. The design targets about 40 minutes in the air for a single pilot.": [
+  "P1 Solo 配備開放式單座駕駛艙與四具涵道升力風扇，目標飛行時間約 40 分鐘。",
+  "P1 Soloは開放式の単座コックピットと4基の揚力ファンを備え、約40分の飛行を目指しています。"
+ ],
+ "C5 combines a high wing with four lift propellers. Its target payload is 5 kg, with a design range of about 130 km.": [
+  "C5 採用上單翼與四具升力旋翼，設計目標為載重 5 公斤、航程約 130 公里。",
+  "高翼と4基の揚力プロペラを備えるC5。設計目標は積載量5 kg、航続距離約130 kmです。"
+ ],
+ "We designed C30 for the journey from a regional depot to an outlying community. Its dedicated cargo bay is sized for a target load of 20 to 30 kg.": [
+  "從區域物流中心到偏遠聚落，C30 的專用貨艙以運載 20 至 30 公斤貨物為設計目標。",
+  "地域の物流拠点から遠く離れた集落へ。C30の専用貨物室は、20〜30 kgの積載を目標に設計しました。"
+ ],
+ "S20 Shuttle is designed for repeated trips between nearby sites. We designed the aircraft and its ground charger together, with a target range of 45 km per flight.": [
+  "S20 Shuttle 為鄰近據點之間的定期往返而設計。機體與地面充電站同步開發，單次目標航程為 45 公里。",
+  "近隣の拠点を繰り返し往復するS20 Shuttle。機体と地上充電器を一緒に設計し、1回の飛行で45 kmの航続距離を目指します。"
+ ],
+ "Two designs for people who dream of flying. Three for the journeys a parcel takes, from a short hop to a flight across a region.": [
+  "兩款載人飛行器，承載人們的飛行夢。三款貨運機，從鄰近據點間的短程往返，到跨區運送。",
+  "空を飛びたい人のための2機種。近くの拠点への配送から広域輸送まで、荷物を運ぶための3機種。"
+ ],
+ "For generations we watched birds and wondered how we might fly. Today we ask another question. Who will we fly for?": [
+  "世世代代，我們仰望飛鳥，問自己怎樣才能飛翔。如今，我們想再問一句：我們願為誰而飛？",
+  "空をゆく鳥を見上げ、人は長い間、どうすれば飛べるのかと考えてきました。今、私たちにはもうひとつの問いがあります。誰のために飛ぶのか。"
+ ],
+ "Imagine a flood has swept away the only bridge to a village. A child needs medicine. Across the river, a pharmacist has filled the prescription. Who will take responsibility for getting it into the hands of the family?": [
+  "想像洪水沖毀了村裡唯一的橋。一個孩子等著用藥，河對岸的藥師已經配好了藥。此刻，誰願意站出來，負責把藥送到家人手中？",
+  "洪水で村に通じる唯一の橋が流されたとします。子どもが薬を待ち、対岸の薬剤師は薬を用意できました。誰が責任を持って、その家族の手に届けるのでしょうか。"
+ ],
+ "Courage is stepping forward. Responsibility begins long before takeoff, with every design decision we make. And when we make a promise, we see it through.": [
+  "勇氣，是在有人需要幫助時挺身而出。責任，早在起飛之前，就始於每一個設計決定。擔當，是許下承諾，便把事情做到底。",
+  "助けを求める人のために一歩を踏み出す勇気。離陸のずっと前から、設計の一つひとつに伴う責任。そして、引き受けたことを最後までやり遂げる覚悟。"
+ ],
+ "Partnerships": [
+  "合作夥伴",
+  "パートナーシップ"
+ ],
+ "Tell us what you want to build, where you need to fly, or which communities you hope to reach. We welcome conversations with engineers, operators and investors.": [
+  "你想打造什麼樣的飛行器？哪條航線，能讓一座聚落與外界重新相連？我們期待與工程師、營運夥伴及投資人交流。",
+  "どんな機体をつくりたいか、どこへ飛びたいか、どの地域に届けたいか。技術者、運航事業者、投資家の皆さまの声をお聞かせください。"
+ ],
+ "Search and rescue": [
+  "空中搜救",
+  "捜索救助"
+ ],
+ "After a tornado, fallen trees and debris can block entire streets. We want to help rescue teams search beyond those roadblocks and locate people who need help.": [
+  "龍捲風過後，倒木與瓦礫可能封住整條街道。我們希望協助搜救人員從空中越過路障，找出受困者的位置。",
+  "竜巻の後、倒木やがれきが道路をふさぐことがあります。地上から近づけない場所を空から捜索し、救助を待つ人の発見に役立てることを目指します。"
+ ],
+ "Flood preparedness and response": [
+  "防災減災與洪災應變",
+  "水害への備えと対応"
+ ],
+ "Before a flood, aerial surveys could help crews spot damage along levees. As water rises, updated views of roads and bridges could help them plan evacuation routes.": [
+  "洪水來臨前，空中巡查可望協助人員及早發現堤防受損之處。水位上升時，最新的道路與橋梁影像可供救災團隊規劃疏散路線。",
+  "増水前に上空から堤防の損傷を見つけ、増水時には道路や橋の最新の映像を避難経路の検討に役立てる構想です。"
+ ],
+ "Border wall patrols": [
+  "邊境牆沿線巡邏",
+  "国境の壁に沿った巡回"
+ ],
+ "Civil applications": [
+  "民用應用",
+  "民間での活用"
+ ],
+ "Wildfire prevention and monitoring": [
+  "森林防火與火情監測",
+  "森林火災の予防と監視"
+ ],
+ "During dry spells, aerial patrols could help forest crews spot smoke early and follow the spread of a fire from a distance.": [
+  "天乾物燥時，空中巡查可協助護林人員及早發現煙霧，並從遠處掌握火勢蔓延的方向。",
+  "乾燥が続く時期に上空から森林を巡回し、煙の早期発見や、離れた場所からの延焼状況の把握に役立てる構想です。"
+ ],
+ "Coastal patrols": [
+  "海岸線巡邏",
+  "沿岸巡回"
+ ],
+ "Along rugged coastlines, patrol flights could help rescue crews check isolated coves and look for boats in distress.": [
+  "沿著崎嶇海岸巡航，協助搜救人員查看偏遠海灣，尋找遇險船隻。",
+  "複雑な海岸線に沿って飛行し、陸から見えにくい入り江の確認や遭難船の捜索を支援する構想です。"
+ ],
+ "We are exploring routine patrols along border walls to help inspection crews identify storm damage and sections in need of repair.": [
+  "我們正探索以例行空中巡查協助人員檢視邊境牆，找出風暴造成的損壞與需要維修的區段。",
+  "国境の壁に沿って定期的に巡回し、暴風雨による損傷や補修が必要な箇所の確認を支援する構想です。"
+ ],
+ "Long-duration flight": [
+  "長航時飛行",
+  "長時間飛行"
+ ],
+ "Internal flight tests show that one of our aircraft can fly continuously for five hours. We are developing automatic takeoff, return and landing for extended patrols.": [
+  "內部飛行測試顯示，我們有一款飛行器可連續飛行 5 小時。為支援長時間巡邏，我們正研發自動起飛、自主返航與自動降落功能。",
+  "社内の飛行試験で、当社の1機種が5時間連続で飛行できることを確認しました。長時間の巡回に向け、自動離陸・自律帰還・自動着陸の機能を開発しています。"
+ ],
+ "These applications are under development. Flight time varies with payload, weather and operating conditions.": [
+  "上述應用仍在開發中。實際航時視載重、天候與操作條件而異。",
+  "各用途への対応は開発中です。飛行時間は積載量、天候、運用条件により異なります。"
+ ],
+ "Published specifications are design targets unless noted otherwise. Images are concept renderings.": [
+  "除另有註明外，性能數據均為設計目標。圖片為概念示意圖。",
+  "特記のない性能値は設計目標です。画像はコンセプトイメージです。"
+ ],
+ "Farm management and wildlife monitoring": [
+  "農場管理與野生動物監測",
+  "農場管理と野生動物の監視"
+ ],
+ "Aerial surveys could help farmers check fences and field edges for signs of wild boar or other wildlife, so they know where to repair gaps and protect crops.": [
+  "從空中巡查圍欄與田埂，協助農場主人發現野豬等野生動物入侵的跡象，及早找出圍欄缺口並修補，減少農作物損失。",
+  "農場の柵や畑の周囲を上空から点検し、イノシシなどが侵入した痕跡を探します。柵の破損箇所を早めに見つけ、農作物の被害を抑えるのが狙いです。"
  ]
 };
 const select=document.getElementById('language');
@@ -918,5 +992,5 @@ for(const attr of ['alt','aria-label','placeholder']){
  for(const el of document.querySelectorAll('['+attr+']'))el.setAttribute(attr,tr(el.getAttribute(attr)));
 }
 document.title=tr(document.title);
-document.querySelector('meta[name=description]').content=tr('Some flights begin with a longing to see the world from above. Others begin with someone waiting on the far side of a river.');
+document.querySelector('meta[name=description]').content=tr('Two designs for people who dream of flying. Three for the journeys a parcel takes, from a short hop to a flight across a region.');
 })();
